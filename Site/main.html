@@ -1,0 +1,2139 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<!-- 브라우저 탭 제목 -->
+<title>Terramars Tactical</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<!-- 검색/요약용 페이지 설명 -->
+<meta name="claude:search" content="Terramars Tactical 밀리터리 커뮤니티를 홍보하는 원페이지 웹사이트. 검은 배경에 흰색 엠블럼, 사진 슬라이드 히어로, 주요 활동 카드, 입대 절차 등으로 구성. 군사·보안 기업 홈페이지 스타일의 밀심(milsim) 클랜 랜딩 페이지.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- 구글 웹폰트 불러오기 (영문/숫자/한글) -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Jost:wght@300;400;500;600&display=swap">
+<style>
+:root{
+  /* 색상 테마 변수 (배경 검정 계열, 글자 뼈대색/회색, 포인트 모래색) */
+  --ink:#0B0B0A; /* 메인 배경색 */
+  --ink-2:#121311; /* 보조 어두운 배경색 */
+  --ink-3:#1B1C19; /* 호버/강조 어두운 배경색 */
+  --bone:#F3F2ED; /* 기본 밝은 글자/버튼 색 */
+  --bone-2:#CFCEC6; /* 보조 밝은 글자색 */
+  --fog:#96968E; /* 흐린 설명/메타 글자색 */
+  --line:rgba(243,242,237,.12); /* 얇은 구분선 색 */
+  --line-2:rgba(243,242,237,.28); /* 진한 구분선/테두리 색 */
+  --sand:#CBBF9B; /* 기준 포인트 컬러 (어두운 배경 아이브로우/강조) */
+  /* 폰트 패밀리 변수 */
+  --f-display:"Jost","IBM Plex Sans KR","Futura","Century Gothic","Avenir Next",system-ui,sans-serif;
+  --f-body:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+  --f-mono:"JetBrains Mono","IBM Plex Sans KR",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  /* 레이아웃 폭과 상단 고정 헤더 높이 */
+  --wrap:1320px;
+  --gut:clamp(16px,4vw,56px);
+  --hdr:76px;
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{background:var(--ink);scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html.lock{overflow:hidden}
+body{margin:0;background:var(--ink);color:var(--bone);font-family:var(--f-body);font-size:16px;line-height:1.75;overflow-x:clip;-webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:break-word}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--ink)}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--sand);outline-offset:3px}
+h1,h2,h3,h4,p,ul,ol,blockquote{margin:0}
+.wrap{width:100%;max-width:var(--wrap);margin-inline:auto;padding-left:max(var(--gut),env(safe-area-inset-left,0px));padding-right:max(var(--gut),env(safe-area-inset-right,0px))}
+.mono{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase}
+.eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--sand);display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor;flex:none}
+.h2{font-weight:600;font-size:clamp(28px,3.4vw,48px);line-height:1.28;letter-spacing:-.025em;text-wrap:balance}
+.lead{color:var(--bone-2);font-size:clamp(16px,1.15vw,18px);max-width:36em}
+.sec{padding-block:clamp(84px,11vw,156px);scroll-margin-top:var(--hdr)}
+
+/* buttons & links */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:52px;padding:0 26px;font-family:var(--f-display);font-weight:500;font-size:14.5px;letter-spacing:.08em;border:1px solid var(--line-2);transition:background .2s,color .2s,border-color .2s;white-space:nowrap}
+.btn .ar,.link-arrow .ar{display:inline-block;transition:transform .2s}
+.btn:hover .ar,.link-arrow:hover .ar{transform:translateX(5px)}
+.btn-solid{background:var(--bone);color:var(--ink);border-color:var(--bone)}
+.btn-solid:hover{background:transparent;color:var(--bone)}
+.btn-ghost:hover{border-color:var(--bone)}
+.btn-sm{min-height:40px;padding:0 18px;font-size:13px}
+.link-arrow{display:inline-flex;align-items:center;gap:12px;font-family:var(--f-display);font-weight:500;font-size:14px;letter-spacing:.14em;text-transform:uppercase;padding-bottom:6px;border-bottom:1px solid var(--line-2);transition:border-color .2s}
+.link-arrow:hover{border-color:var(--bone)}
+
+/* header */
+.hdr{position:fixed;top:0;left:0;right:0;z-index:50;padding-top:env(safe-area-inset-top,0px);border-bottom:1.3px solid rgba(255, 245, 245, 0.582);transition:background .3s,border-color .3s;}
+.hdr.is-solid,.hdr.menu-open{background:rgba(11,11,10,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom-color:var(--line)}
+.hdr-in{height:var(--hdr);display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{flex:none}
+.brand img{height:40px;width:auto}
+.menu{margin-left:auto}
+.menu>ul{list-style:none;padding:0;margin:0;display:flex;align-items:center}
+.menu li{position:relative}
+.menu>ul>li:last-child>a{padding-right:0}
+.menu>ul>li:last-child>a::after{right:0}
+.menu>ul>li>a{position:relative;display:flex;align-items:center;gap:7px;height:var(--hdr);padding:0 14px;font-family:var(--f-display);font-weight:500;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--bone-2);white-space:nowrap;transition:color .2s}
+.menu>ul>li>a::after{content:"";position:absolute;left:14px;right:14px;bottom:22px;height:1px;background:var(--bone);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.menu>ul>li:hover>a,
+.menu>ul>li.is-open>a{color:var(--bone)}
+.menu>ul>li:hover>a::after,
+.menu>ul>li.is-open>a::after{transform:scaleX(1)}
+.caret{width:6.5px;height:6.5px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg);opacity:.6;flex:none}
+.sub{position:absolute;top:calc(100% - 8px);left:4px;min-width:340px;background:var(--ink-2);border:1px solid var(--line);border-top:1px solid var(--bone);padding:10px 0;z-index:60;visibility:hidden;opacity:0;pointer-events:none;transform:translateY(6px);transition:opacity .18s,transform .18s,visibility .18s}
+.has-sub:hover .sub,
+.has-sub.is-open .sub{visibility:visible;opacity:1;pointer-events:auto;transform:none}
+.menu>ul>li:nth-last-child(-n+3) .sub{left:auto;right:0}
+.sub a{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:10px 20px;font-size:14.5px;color:var(--bone-2);white-space:nowrap;transition:background .15s,color .15s}
+.sub a span{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.14em;color:var(--fog)}
+.sub a:hover{background:var(--ink-3);color:var(--bone)}
+.hdr-act{display:flex;align-items:center;gap:10px;flex:none}
+.burger{display:none;width:44px;height:44px;background:none;border:1px solid var(--line-2);cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.burger i{display:block;width:18px;height:1.5px;background:var(--bone);transition:transform .25s}
+.burger.is-open i:first-child{transform:translateY(3.75px) rotate(45deg)}
+.burger.is-open i:last-child{transform:translateY(-3.75px) rotate(-45deg)}
+.mnav{position:fixed;inset:0;z-index:49;background:var(--ink);overflow-y:auto;padding-top:calc(var(--hdr) + env(safe-area-inset-top,0px) + 20px);padding-bottom:calc(32px + env(safe-area-inset-bottom,0px))}
+.mnav nav{display:grid;gap:28px;margin-bottom:36px}
+.mgroup{display:grid;gap:6px;padding-bottom:24px;border-bottom:1px solid var(--line)}
+.mgroup .mtop{font-family:var(--f-display);font-size:30px;font-weight:400;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
+.mgroup a:not(.mtop){color:var(--bone-2);font-size:16px;padding:4px 0}
+
+/* hero */
+.hero{position:relative;min-height:clamp(620px,92vh,980px);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;isolation:isolate;background:var(--ink)}
+.hero-slides{position:absolute;inset:0;z-index:-3;overflow:hidden}
+.hero-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:0;transform:scale(1.04);transition:opacity 1.4s ease,transform 6.5s ease;filter:grayscale(35%) contrast(1.05)}
+.hero-slide.is-active{opacity:1;transform:scale(1)}
+.hero-shade{position:absolute;inset:0;z-index:-2;pointer-events:none;background:
+  linear-gradient(90deg,rgba(11,11,10,.95) 0%,rgba(11,11,10,.78) 30%,rgba(11,11,10,.2) 64%,rgba(11,11,10,0) 100%),
+  linear-gradient(0deg,#0B0B0A 0%,rgba(11,11,10,0) 34%),
+  linear-gradient(180deg,rgba(11,11,10,.85) 0%,rgba(11,11,10,0) 24%)}
+.hero-in{position:relative;padding-block:calc(var(--hdr) + 80px) 136px;display:grid;gap:30px;justify-items:start}
+.hero h1{font-family:var(--f-display);font-weight:300;font-size:clamp(40px,6.6vw,106px);line-height:1;letter-spacing:-.018em}
+.hero h1 span{display:block}
+.hero h1 .strong{font-weight:600}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.legend{position:absolute;left:0;right:0;bottom:0;border-top:1px solid var(--line);background:rgba(11,11,10,.6)}
+.legend-in{min-height:60px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 30px;color:var(--fog);font-size:10.5px;padding-block:12px}
+.legend-in b{color:var(--bone-2);font-weight:500}
+.slide-bars{display:inline-flex;align-items:center;gap:8px}
+.slide-bar{width:22px;height:2px;padding:0;border:0;background:rgba(243,242,237,.24);cursor:pointer;transition:background .25s ease,width .25s ease}
+.slide-bar.is-active{width:36px;background:var(--bone)}
+.legend-in .status{margin-left:auto;color:var(--bone-2);display:inline-flex;align-items:center;gap:10px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--sand);box-shadow:0 0 0 4px rgba(203,191,155,.18);animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 7px rgba(203,191,155,0)}}
+
+/* intro */
+.intro-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(48px,7vw,120px);align-items:end}
+.etym{display:grid;gap:2px}
+.etym-row{display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap}
+.etym .w{font-family:var(--f-display);font-weight:300;font-size:clamp(68px,10.5vw,172px);line-height:.86;letter-spacing:-.02em}
+.etym .g{display:grid;gap:2px;padding-bottom:.9em;color:var(--fog);font-size:11px}
+.etym .g b{color:var(--bone-2);font-weight:500;font-family:var(--f-body);font-size:15px;letter-spacing:0}
+.etym .plus{font-family:var(--f-display);font-weight:300;font-size:clamp(36px,4vw,64px);line-height:1;color:var(--sand);padding-left:.12em}
+.intro-copy{display:grid;gap:26px;align-content:end;min-width:0}
+.intro-copy p:not(.eyebrow){color:var(--bone-2)}
+
+/* areas of operation (2분할 스플릿 레이아웃 - 검정 테마 + 좌하단/우상단 은은한 퍼짐) */
+.ao{
+  padding-block:0;
+  background:var(--ink);
+  scroll-margin-top:var(--hdr);
+}
+.ao-split{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  min-height:clamp(500px,58vh,720px);
+}
+.ao-media{
+  position:relative;
+  min-height:360px;
+  overflow:hidden;
+  background:var(--ink-2);
+}
+.ao-media img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+}
+.ao-panel{
+  position:relative;
+  isolation:isolate;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:flex-start;
+  gap:20px;
+  padding:clamp(44px,6vw,88px) clamp(28px,5vw,84px);
+  background:
+    radial-gradient(ellipse 95% 85% at 0% 100%, rgba(243, 242, 237, .14) 0%, rgba(150, 150, 142, .07) 42%, rgba(11, 11, 10, 0) 76%),
+    radial-gradient(ellipse 85% 75% at 100% 0%, rgba(243, 242, 237, .10) 0%, rgba(150, 150, 142, .05) 42%, rgba(11, 11, 10, 0) 74%),
+    var(--ink);
+  color:var(--bone);
+  overflow:hidden;
+}
+.ao-panel > *{
+  position:relative;
+  z-index:1;
+}
+.ao-panel .h2{
+  font-family:'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif;
+  font-weight:700;
+  font-size:clamp(36px,3.8vw,54px);
+  line-height:1.18;
+  letter-spacing:-.025em;
+  color:var(--bone);
+}
+.ao-panel .lead{
+  max-width:28em;
+  font-size:clamp(19px,1.65vw,26px);
+  font-weight:400;
+  line-height:1.5;
+  color:var(--bone);
+}
+.ao-cta-wrap{
+  padding-top:8px;
+}
+.ao-box-btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:46px;
+  padding:0 26px;
+  background:var(--bone);
+  color:var(--ink);
+  border:1px solid var(--bone);
+  font-family:var(--f-body);
+  font-weight:600;
+  font-size:14.5px;
+  cursor:pointer;
+  transition:background .2s,color .2s;
+}
+.ao-box-btn:hover{
+  background:transparent;
+  color:var(--bone);
+}
+@media (max-width:960px){
+  .ao-split{
+    grid-template-columns:minmax(0,1fr);
+    min-height:auto;
+  }
+  .ao-media{
+    aspect-ratio:16/9;
+    min-height:260px;
+  }
+}
+
+/* ── OUR CODE (화이트 배경 + 4열 카드 레이아웃 · 한 화면 균형 맞춤) ── */
+.sec.code{
+  padding-block:clamp(48px,6vh,82px);
+}
+.code{
+  position:relative;
+  background:#FFFFFF;
+  color:var(--ink);
+  overflow:hidden;
+  isolation:isolate;
+}
+.code .wrap{
+  max-width:1680px;
+  padding-inline:clamp(24px,3.5vw,64px);
+}
+.code .wm{
+  display:none;
+}
+.code-in{
+  display:grid;
+  gap:clamp(26px,3.2vh,40px);
+}
+.code-head{
+  max-width:1160px;
+  display:grid;
+  gap:9px;
+}
+.code-title{
+  font-weight:700;
+  font-size:clamp(30px,3.2vw,44px);
+  line-height:1.18;
+  letter-spacing:-.025em;
+  color:var(--ink);
+}
+.code-sub{
+  font-size:clamp(17.5px,1.45vw,22px);
+  font-weight:600;
+  line-height:1.38;
+  letter-spacing:-.015em;
+  color:#3B3B37;
+}
+.code-desc{
+  margin-top:3px;
+  font-size:clamp(16.5px,1.25vw,19.5px);
+  font-weight:400;
+  line-height:1.66;
+  color:rgba(11,11,10,.82);
+}
+.code-cards{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:20px;
+}
+.code-card{
+  position:relative;
+  min-height:clamp(390px,48vh,490px);
+  background:var(--ink);
+  border:0;
+  outline:none;
+  box-shadow:none;
+  cursor:default;
+  overflow:hidden;
+  isolation:isolate;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+  padding:26px 26px 24px;
+}
+.code-card img{
+  position:absolute;
+  inset:-1px;
+  width:calc(100% + 2px);
+  height:calc(100% + 2px);
+  max-width:none;
+  object-fit:cover;
+  z-index:-2;
+  border:0;
+  pointer-events:none;
+  filter:grayscale(32%) contrast(1.06) brightness(.92);
+}
+.code-card::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  pointer-events:none;
+  background:
+    radial-gradient(ellipse 85% 65% at 75% 18%, rgba(243,242,237,.14) 0%, rgba(11,11,10,0) 68%),
+    linear-gradient(
+      180deg,
+      rgba(11,11,10,.24) 0%,
+      rgba(11,11,10,.38) 46%,
+      rgba(11,11,10,.92) 100%
+    );
+}
+.code-card-body{
+  display:grid;
+  gap:8px;
+}
+.code-card h3{
+  font-size:clamp(21px,1.6vw,26px);
+  font-weight:700;
+  line-height:1.24;
+  letter-spacing:-.02em;
+  color:var(--bone);
+}
+.code-card p{
+  font-size:14.5px;
+  line-height:1.6;
+  color:var(--bone-2);
+}
+.code-card-link{
+  margin-top:5px;
+  width:fit-content;
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  font-size:14px;
+  font-weight:600;
+  color:var(--bone);
+  cursor:default;
+  transition:color .2s ease;
+}
+.code-card-link:hover,
+.code-card-link:focus-visible{
+  color:#FFFFFF;
+}
+.code-card-link .ar{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:21px;
+  height:21px;
+  border-radius:50%;
+  background:var(--bone);
+  color:var(--ink);
+  font-size:12px;
+  font-weight:700;
+  transition:transform .2s ease,background .2s ease;
+}
+.code-card-link:hover .ar,
+.code-card-link:focus-visible .ar{
+  transform:translateX(3px);
+  background:#FFFFFF;
+}
+@media (max-width:1024px){
+  .code-cards{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+}
+@media (max-width:600px){
+  .code-cards{
+    grid-template-columns:minmax(0,1fr);
+  }
+  .code-card{
+    min-height:320px;
+  }
+}
+
+/* ── FLAGSHIP TECH BANNER (Terramars Technology 독자 작전통제 체계 · 4분할 배경) ── */
+.tech-banner{
+  position:relative;
+  min-height:clamp(640px,82vh,880px);
+  display:flex;
+  align-items:center;
+  overflow:hidden;
+  isolation:isolate;
+  background:var(--ink);
+  border-top:0;
+  margin-top:0;
+  scroll-margin-top:var(--hdr);
+}
+.tech-bg-grid{
+  position:absolute;
+  inset:0;
+  z-index:-2;
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:0;
+  background:var(--ink);
+}
+.tech-bg-cell{
+  position:relative;
+  width:100%;
+  height:100%;
+  overflow:hidden;
+  background:var(--ink);
+}
+.tech-bg{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transform:scale(1.01);
+  filter:grayscale(20%) contrast(1.06) brightness(.95);
+}
+.tech-bg--atak{
+  object-position:20% 20%;
+}
+.tech-bg--nvg{
+  object-position:45% 35%;
+}
+.tech-bg--mh60{
+  object-position:65% 65%;
+}
+.tech-bg--mh6{
+  object-position:40% 40%;
+}
+.tech-shade{
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  pointer-events:none;
+  background:
+    linear-gradient(90deg, rgba(11,11,10,.88) 0%, rgba(11,11,10,.62) 34%, rgba(11,11,10,.14) 68%, rgba(11,11,10,.05) 100%),
+    linear-gradient(0deg, rgba(11,11,10,.68) 0%, rgba(11,11,10,0) 32%, rgba(11,11,10,.18) 100%);
+}
+.tech-in{
+  display:grid;
+  gap:22px;
+  justify-items:start;
+  padding-block:clamp(88px,11vw,140px);
+}
+.tech-tag{
+  font-family:var(--f-mono);
+  font-size:12px;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:var(--sand);
+}
+.tech-mark{
+  font-family:"IBM Plex Sans KR","Avenir Next","Century Gothic",sans-serif;
+  font-weight:400;
+  font-size:clamp(42px,5.6vw,78px);
+  line-height:1;
+  letter-spacing:.22em;
+  color:var(--bone);
+  display:inline-flex;
+  align-items:flex-start;
+}
+.tech-tm{
+  font-family:var(--f-mono);
+  font-size:.24em;
+  font-weight:600;
+  letter-spacing:.04em;
+  color:var(--bone);
+  line-height:1;
+  margin-top:.25em;
+  margin-left:-.35em;
+}
+.tech-sub{
+  font-family:var(--f-mono);
+  font-size:clamp(11px,1.05vw,13px);
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  color:var(--bone-2);
+}
+.tech-copy{
+  max-width:46ch;
+  font-size:clamp(16.5px,1.25vw,19px);
+  line-height:1.76;
+  color:rgba(243,242,237,.9);
+}
+.tech-cta{
+  margin-top:12px;
+}
+@media (max-width:720px){
+  .tech-banner{
+    min-height:clamp(560px,76vh,740px);
+  }
+  .tech-bg-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    grid-template-rows:repeat(2,minmax(0,1fr));
+  }
+  .tech-shade{
+    background:linear-gradient(0deg, rgba(11,11,10,.96) 0%, rgba(11,11,10,.86) 66%, rgba(11,11,10,.48) 100%);
+  }
+}
+
+/* ── ACTIVITIES (Constellis 스타일 1칸 무한 순환 캐러셀 · 파란 제목 제거 · 검은 Read More) ── */
+#activities{
+  background:#F4F4F2;
+  color:var(--ink);
+  padding-block:clamp(76px,9vw,124px);
+}
+.act-head{
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  gap:20px;
+  flex-wrap:wrap;
+  margin-bottom:clamp(28px,3.2vw,40px);
+}
+.act-head-left{
+  display:grid;
+  gap:8px;
+}
+.act-head-left .eyebrow{
+  color:#6E5F38;
+}
+.act-head-left .h2{
+  color:var(--ink);
+  font-weight:700;
+  font-size:clamp(28px,3vw,42px);
+  line-height:1.22;
+}
+.act-all{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  margin-left:auto;
+  font-family:var(--f-display);
+  font-size:13px;
+  font-weight:600;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--ink);
+  transition:opacity .2s ease;
+}
+.act-all:hover{
+  opacity:.72;
+}
+.act-stage{
+  position:relative;
+}
+.act-viewport{
+  position:relative;
+  overflow:hidden;
+}
+.act-track{
+  display:flex;
+  gap:24px;
+  transition:transform .78s cubic-bezier(.16,1,.3,1);
+  will-change:transform;
+}
+.act-track.no-anim{
+  transition:none;
+}
+.act-slide{
+  flex:0 0 calc((100% - 72px) / 4);
+  min-width:0;
+}
+.act-edge-btn{
+  position:absolute;
+  top:50%;
+  transform:translateY(-50%);
+  z-index:5;
+  width:36px;
+  height:52px;
+  padding:0;
+  border:0;
+  background:transparent;
+  color:rgba(11,11,10,.32);
+  display:grid;
+  place-items:center;
+  cursor:pointer;
+  transition:color .2s ease,transform .2s ease;
+}
+.act-edge-btn svg{
+  width:18px;
+  height:32px;
+  display:block;
+}
+.act-edge-btn:hover{
+  color:rgba(11,11,10,.88);
+}
+.act-edge-btn--prev{
+  left:-36px;
+}
+.act-edge-btn--next{
+  right:-36px;
+}
+@media (max-width:1420px){
+  .act-edge-btn--prev{
+    left:-22px;
+  }
+  .act-edge-btn--next{
+    right:-22px;
+  }
+}
+.act-card{
+  display:flex;
+  flex-direction:column;
+  height:100%;
+  color:var(--ink);
+}
+.act-thumb{
+  position:relative;
+  aspect-ratio:1/1;
+  width:100%;
+  background:var(--ink-2);
+  overflow:hidden;
+  margin-bottom:18px;
+}
+.act-thumb canvas{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  display:block;
+  transition:transform .5s ease;
+}
+.act-thumb .act-photo{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  display:block;
+  object-fit:cover;
+  object-position:center;
+  transition:transform .5s ease;
+}
+.act-thumb.has-photo canvas{
+  display:none;
+}
+.act-card:hover .act-thumb .act-photo{
+  transform:scale(1.04);
+}
+.act-thumb-tag{
+  position:absolute;
+  top:14px;
+  left:14px;
+  z-index:2;
+  padding:4px 9px;
+  background:rgba(11,11,10,.78);
+  color:var(--bone);
+  font-size:10.5px;
+  letter-spacing:.14em;
+}
+.act-card:hover .act-thumb canvas{
+  transform:scale(1.04);
+}
+.act-desc{
+  font-size:clamp(15.5px,1.15vw,17px);
+  font-weight:500;
+  line-height:1.65;
+  color:var(--ink);
+  margin-bottom:18px;
+}
+.act-more{
+  margin-top:auto;
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  font-size:13.5px;
+  font-weight:600;
+  color:var(--ink);
+}
+.ar-circle{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:20px;
+  height:20px;
+  border-radius:50%;
+  background:var(--ink);
+  color:#FFFFFF;
+  font-size:11px;
+  font-weight:700;
+  line-height:1;
+  transition:transform .2s ease,background .2s ease;
+}
+.act-all .ar-circle{
+  background:var(--ink);
+}
+.act-all:hover .ar-circle,
+.act-card:hover .act-more .ar-circle{
+  transform:translateX(3px);
+}
+@media (max-width:960px){
+  .act-track{
+    gap:20px;
+  }
+  .act-slide{
+    flex:0 0 calc((100% - 20px) / 2);
+  }
+}
+@media (max-width:560px){
+  .act-all,
+  .act-edge-btn{
+    display:none;
+  }
+  .act-track{
+    gap:16px;
+  }
+  .act-slide{
+    flex:0 0 100%;
+  }
+}
+
+/* ── ENLISTMENT SPLIT (흰색 영역 왼쪽 밀착 대형 사진 + 우측 가로로 넓은 텍스트) ── */
+.pipe{
+  background:#FFFFFF;
+  color:var(--ink);
+  padding-block:clamp(64px,7.5vw,112px);
+  border-top:1px solid rgba(11,11,10,.08);
+  scroll-margin-top:var(--hdr);
+}
+.pipe-split{
+  max-width:1680px;
+  margin-right:auto;
+  margin-left:0;
+  padding-right:clamp(24px,3.2vw,56px);
+  padding-left:0;
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);
+  gap:clamp(32px,4vw,64px);
+  align-items:center;
+}
+.pipe-media{
+  position:relative;
+  width:100%;
+  min-height:clamp(380px,45vw,560px);
+  aspect-ratio:16/10.5;
+  overflow:hidden;
+  background:#ECECE8;
+}
+.pipe-media img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+}
+.pipe-panel{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:flex-start;
+  gap:18px;
+  padding-left:clamp(8px,1.2vw,20px);
+  background:#FFFFFF;
+  color:var(--ink);
+}
+.pipe-title{
+  font-family:'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif;
+  font-weight:700;
+  font-size:clamp(34px,3.4vw,48px);
+  line-height:1.24;
+  letter-spacing:-.025em;
+  color:var(--ink);
+}
+.pipe-quote{
+  max-width:72ch;
+  font-size:clamp(17.5px,1.3vw,20.5px);
+  font-style:italic;
+  line-height:1.86;
+  color:#3F3F3B;
+}
+.pipe-author{
+  font-size:clamp(16px,1.1vw,17px);
+  font-weight:500;
+  color:#666660;
+  margin-top:-2px;
+}
+.pipe-cta{
+  margin-top:8px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:48px;
+  padding:0 24px;
+  background:var(--ink);
+  color:var(--bone);
+  font-family:var(--f-body);
+  font-weight:600;
+  font-size:15px;
+  border:1px solid var(--ink);
+  transition:background .2s ease,color .2s ease,border-color .2s ease;
+}
+.pipe-cta:hover,
+.pipe-cta:focus-visible{
+  background:var(--ink-3);
+  border-color:var(--ink-3);
+  color:#FFFFFF;
+}
+@media (max-width:960px){
+  .pipe-split{
+    grid-template-columns:minmax(0,1fr);
+    gap:28px;
+    padding-inline:0;
+  }
+  .pipe-media{
+    min-height:260px;
+    aspect-ratio:16/10;
+  }
+  .pipe-panel{
+    padding-inline:clamp(20px,4vw,36px);
+  }
+  .pipe-quote{
+    max-width:none;
+  }
+}
+
+/* ── FOOTER (참고 영상 스타일: 좌측 로고/SNS아이콘/연락처 + 우측 다단 링크) ── */
+.ftr{
+  border-top:1px solid var(--line);
+  background:var(--ink);
+  color:var(--bone);
+}
+.ftr a{
+  cursor:pointer;
+}
+.ftr-grid{
+  display:grid;
+  grid-template-columns:minmax(260px,1.25fr) repeat(2,minmax(160px,.9fr)) minmax(180px,1fr);
+  gap:clamp(32px,4vw,56px);
+  padding-block:clamp(56px,6vw,84px) clamp(44px,5vw,64px);
+  align-items:start;
+}
+.ftr-brand{
+  display:grid;
+  gap:16px;
+  align-content:start;
+}
+.ftr-logo-row{
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
+.ftr-brand img{
+  width:52px;
+  height:auto;
+  flex:none;
+}
+.ftr-brand-name{
+  display:grid;
+  gap:2px;
+}
+.ftr-brand-name b{
+  font-family:var(--f-display);
+  font-weight:600;
+  font-size:21px;
+  letter-spacing:.05em;
+  line-height:1.15;
+  color:var(--bone);
+}
+.ftr-brand-name span{
+  font-size:13.5px;
+  color:var(--bone-2);
+}
+.social{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:12px;
+  margin-top:2px;
+}
+.social a{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:34px;
+  height:34px;
+  border-radius:4px;
+  color:var(--bone);
+  border:1px solid rgba(243,242,237,.16);
+  background:rgba(243,242,237,.03);
+  transition:color .2s ease,border-color .2s ease,background .2s ease,transform .2s ease;
+}
+.social a:hover,
+.social a:focus-visible{
+  color:#FFFFFF;
+  border-color:var(--bone);
+  background:rgba(243,242,237,.12);
+  transform:translateY(-1px);
+}
+.social svg{
+  width:16px;
+  height:16px;
+  display:block;
+  fill:currentColor;
+}
+.ftr-contacts{
+  display:grid;
+  gap:8px;
+  margin-top:2px;
+  font-family:var(--f-mono);
+  font-size:12.5px;
+  letter-spacing:.04em;
+  color:var(--bone-2);
+}
+.ftr-contacts a{
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  width:fit-content;
+  color:var(--bone-2);
+  transition:color .2s ease;
+}
+.ftr-contacts a:hover,
+.ftr-contacts a:focus-visible{
+  color:#FFFFFF;
+  text-decoration:underline;
+  text-underline-offset:3px;
+}
+.ftr-contacts svg{
+  width:14px;
+  height:14px;
+  flex:none;
+  color:var(--sand);
+}
+.ftr-col h4{
+  font-family:var(--f-body);
+  font-size:14.5px;
+  font-weight:700;
+  letter-spacing:0;
+  text-transform:none;
+  color:var(--bone);
+  margin-bottom:16px;
+}
+.ftr-col ul{
+  list-style:none;
+  padding:0;
+  display:grid;
+  gap:9px;
+}
+.ftr-col ul a{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  font-size:14.5px;
+  color:var(--bone-2);
+  transition:color .18s ease,transform .18s ease;
+}
+.ftr-col ul a:hover,
+.ftr-col ul a:focus-visible{
+  color:#FFFFFF;
+  transform:translateX(3px);
+}
+.ftr-bot{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px 28px;
+  justify-content:space-between;
+  align-items:center;
+  padding-block:20px 26px;
+  border-top:1px solid var(--line);
+  color:var(--fog);
+  font-size:12.5px;
+}
+.ftr-bot-links{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:18px;
+}
+.ftr-bot-links a{
+  color:var(--fog);
+  transition:color .2s ease;
+}
+.ftr-bot-links a:hover,
+.ftr-bot-links a:focus-visible{
+  color:var(--bone);
+}
+
+/* responsive */
+@media (max-width:1180px){
+  .menu{display:none}
+  .burger{display:flex}
+  .hdr-act{margin-left:auto}
+}
+@media (max-width:960px){
+  .intro-grid{grid-template-columns:minmax(0,1fr)}
+  .ftr-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ftr-brand{grid-column:1/-1}
+}
+@media (max-width:600px){
+  :root{--hdr:66px}
+  .brand img{height:32px}
+  .hero-shade{background:linear-gradient(0deg,#0B0B0A 0%,rgba(11,11,10,.86) 52%,rgba(11,11,10,.35) 100%)}
+  .hero-in{padding-bottom:150px}
+  .legend-in .status{margin-left:0}
+  .ftr-grid{grid-template-columns:minmax(0,1fr)}
+  .etym .g{padding-bottom:.4em}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .dot{animation:none}
+  .hero-slide{transition:none;transform:none}
+  .act-thumb canvas,.act-track{transition:none}
+}
+.hero .wrap{max-width:none;padding-left:max(clamp(56px,7vw,110px),env(safe-area-inset-left,0px));padding-right:max(clamp(56px,7vw,110px),env(safe-area-inset-right,0px))}
+@media (max-width:600px){
+  .hero .wrap{padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px))}
+}
+#about{
+  background:var(--bone);
+  color:var(--ink);
+}
+#about .eyebrow,
+#about .etym .plus{
+  color:#6E5F38;
+}
+#about .etym .g,
+#about .intro-copy p:not(.eyebrow){
+  color:rgba(11,11,10,.78);
+}
+#about .etym .g b{
+  color:var(--ink);
+}
+#about .link-arrow{
+  color:var(--ink);
+  border-bottom-color:rgba(11,11,10,.32);
+}
+#about .link-arrow:hover{
+  border-color:var(--ink);
+}
+.ao-showcase{
+  background:var(--bone);
+  color:var(--ink);
+  padding-block:clamp(24px,2.5vw,38px);
+}
+#about .wrap{
+  max-width:1840px;
+  padding-inline:clamp(12px,1.5vw,28px);
+}
+.trust-intro{
+  max-width:980px;
+  margin:0 auto clamp(56px,7vw,88px);
+  display:grid;
+  gap:20px;
+}
+.trust-head{
+  display:flex;
+  align-items:center;
+  gap:16px;
+}
+.trust-logo{
+  width:46px;
+  height:auto;
+  flex:none;
+  filter:invert(1);
+}
+.trust-title{
+  display:grid;
+  line-height:1.25;
+  letter-spacing:-.025em;
+}
+.trust-title span{
+  font-size:clamp(21px,1.95vw,28px);
+  font-weight:400;
+  color:#4A4944;
+}
+.trust-title strong{
+  font-size:clamp(24px,2.3vw,33px);
+  font-weight:600;
+  color:var(--ink);
+}
+.trust-desc{
+  color:rgba(11,11,10,.78);
+  font-size:clamp(18px,1.35vw,21.5px);
+  line-height:1.9;
+}
+.ao-showcase .sec-head{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  gap:6px;
+  margin-bottom:clamp(12px,1.4vw,18px);
+}
+.ao-showcase .eyebrow{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  margin:0 auto;
+  color:#6E5F38;
+  font-size:12.5px;
+  font-weight:600;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+}
+.ao-showcase .eyebrow::before,
+.ao-showcase .eyebrow::after{
+  content:"";
+  display:inline-block;
+  width:28px;
+  height:1px;
+  background:currentColor;
+  opacity:.7;
+  flex:none;
+}
+.ao-showcase .h2{
+  margin:0;
+  color:var(--ink);
+  font-family:'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif;
+  font-size:clamp(30px,3.2vw,46px);
+  font-weight:700;
+  line-height:1.2;
+  letter-spacing:-.025em;
+}
+.region-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:14px;
+}
+.region-card{
+  position:relative;
+  aspect-ratio:16/9.2;
+  overflow:hidden;
+  background:#090C14;
+  display:block;
+}
+.region-card img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:transform .45s ease;
+}
+.region-card::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(180deg,rgba(9,12,20,.08) 35%,rgba(9,12,20,.88) 100%);
+  transition:background .35s ease;
+}
+.region-bar{
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:0;
+  z-index:2;
+  padding:20px 24px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:14px;
+  color:#FFFFFF;
+  transition:opacity .25s ease;
+}
+.region-title{
+  font-size:clamp(20px,1.7vw,27px);
+  font-weight:700;
+  letter-spacing:-.02em;
+}
+.region-arrow{
+  width:32px;
+  height:32px;
+  border-radius:50%;
+  background:var(--ink);
+  border:1px solid rgba(243,242,237,.35);
+  color:#FFFFFF;
+  display:grid;
+  place-items:center;
+  flex:none;
+  font-size:16px;
+  font-weight:700;
+}
+.region-overlay{
+  position:absolute;
+  inset:0;
+  z-index:3;
+  padding:28px 26px;
+  background:rgba(10,13,22,.93);
+  color:#FFFFFF;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  gap:14px;
+  opacity:0;
+  transition:opacity .3s ease;
+}
+.region-overlay strong{
+  font-size:clamp(22px,1.7vw,27px);
+  font-weight:700;
+  letter-spacing:-.02em;
+  line-height:1.25;
+}
+.region-overlay p{
+  font-size:clamp(14.5px,1.05vw,16.5px);
+  font-weight:400;
+  line-height:1.75;
+  color:rgba(255,255,255,.92);
+  word-break:keep-all;
+}
+.region-card:hover img,
+.region-card:focus-visible img{
+  transform:scale(1.04);
+}
+.region-card:hover .region-overlay,
+.region-card:focus-visible .region-overlay{
+  opacity:1;
+}
+.region-card:hover .region-bar,
+.region-card:focus-visible .region-bar{
+  opacity:0;
+}
+@media (max-width:900px){
+  .region-grid{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:12px;
+  }
+}
+html, body{
+  font-family:'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  text-rendering:geometricPrecision;
+}
+.hero .eyebrow,
+.hero-sub,
+.hero-desc,
+.hero p,
+.hero .btn,
+.hero a,
+.hero-foot,
+.hero-meta{
+  font-family:'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:geometricPrecision;
+}
+.hero .eyebrow{
+  color:var(--sand);
+  font-weight:600;
+  letter-spacing:.14em;
+}
+.hero-sub,
+.hero-desc,
+.hero p:not(.eyebrow){
+  font-weight:400;
+  color:rgba(255,255,255,.88);
+}
+.hero .btn,
+.hero a{
+  font-weight:600;
+}
+.brand img{
+  height:54px;
+}
+@media (max-width:600px){
+  .brand img{
+    height:42px;
+  }
+}
+/* ── 소개 문단과 '글로벌 운영 거점' 사이 여백 축소 ── */
+.trust-intro{
+  margin-bottom:clamp(16px,2vw,24px);
+}
+.tech-banner .btn-solid{
+  font-weight:700;
+  letter-spacing:-0.02em;
+  line-height:1;
+}
+.tech-banner .btn-solid .ar{
+  font-weight:700;
+  margin-left:4px;
+}
+</style>
+</head>
+<body>
+
+<!-- ───────── HEADER (상단 고정 네비게이션 및 모바일 메뉴) ───────── -->
+<header class="hdr" id="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="main.html" aria-label="Terramars Tactical 홈"><img src="assets/logo-horizontal.png" alt="Terramars Tactical" width="1635" height="483"></a>
+    <nav class="menu" aria-label="주 메뉴">
+      <ul>
+        <li class="has-sub"><a href="">Firm <i class="caret"></i></a>
+          <div class="sub">
+            <a href="who-we-are.html">WHO WE ARE <span>WHO</span></a>
+            <a href="our-commitment.html">OUR COMMITMENT <span>CMT</span></a>
+            <a href="our-history.html">OUR HISTORY <span>HST</span></a>
+          </div>
+        </li>
+        <li class="has-sub"><a href="">PERSONNEL <i class="caret"></i></a>
+          <div class="sub">
+            <a href="armed-unarmed-personnel.html">ARMED &amp; UNARMED PERSONNEL <span>OPS</span></a>
+            <a href="">SPECIALIZED MEDICAL PERSONNEL <span>MED</span></a>
+            <a href="">AVIATION &amp; MOBILITY PERSONNEL <span>AMP</span></a>
+            <a href="">COMMAND, INTEL &amp; COMMS STAFF <span>CIC</span></a>
+          </div>
+        </li>
+        <li class="has-sub"><a href="">TECHNOLOGY <i class="caret"></i></a>
+          <div class="sub">
+            <a href="">TERRAMARS TACTICAL AIR-GROUND COMMAND GRID <span>TTAC</span></a>
+            <a href="">MULTI-OPTIC NIGHT VISION <span>NVG</span></a>
+            <a href="">AIR-GROUND SENSOR &amp; STRIKE <span>ISR</span></a>
+          </div>
+        </li>
+        <li class="has-sub"><a href="">CRITICAL SERVICES <i class="caret"></i></a>
+          <div class="sub">
+            <a href="">ASSET &amp; CORPORATE PROTECTION <span>AST</span></a>
+            <a href="">FACILITY SECURITY <span>FAC</span></a>
+            <a href="">RESOURCE ACQUISITION SUPPORT <span>RSC</span></a>
+            <a href="">INTELLIGENCE COLLECTION &amp; ANALYSIS <span>INT</span></a>
+            <a href="">AERIAL INTELLIGENCE &amp; RECON <span>AIR</span></a>
+          </div>
+        </li>
+        <li class="has-sub"><a href="">TRAINING <i class="caret"></i></a>
+          <div class="sub">
+            <a href="">Terramars Joint Training Center <span>TJTC</span></a>
+          </div>
+        </li>
+        <li class="has-sub"><a href="">CAREERS <i class="caret"></i></a>
+          <div class="sub">
+            <a href="">CURRENT OPENINGS <span>OPN</span></a>
+            <a href="">SELECTION PROCESS <span>SEL</span></a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+    <div class="hdr-act">
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="메뉴 열기"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<!-- 모바일 전체 화면 메뉴 (JS로 열림/닫힘 제어) -->
+<div class="mnav" id="mnav" hidden>
+  <div class="wrap">
+    <nav aria-label="모바일 메뉴">
+      <div class="mgroup"><a class="mtop" href="">Firm</a><a href="who-we-are.html">Who We Are</a><a href="our-commitment.html">Our Commitment</a><a href="our-history.html">Our History</a></div>
+      <div class="mgroup"><a class="mtop" href="">Personnel</a><a href="">Armed/Unarmed · Medical · Aviation · Command</a></div>
+      <div class="mgroup"><a class="mtop" href="">Technology</a><a href="">TTAC Command Grid · NVG · ISR</a></div>
+      <div class="mgroup"><a class="mtop" href="">Critical Services</a><a href="">Convoy · Infrastructure · Maritime · Intel</a></div>
+      <div class="mgroup"><a class="mtop" href="">Training</a><a href="">Tactical Consulting · Field &amp; Urban Drills</a></div>
+      <div class="mgroup"><a class="mtop" href="">Careers</a><a href="">Active Recruitment · Selection · Benefits</a></div>
+    </nav>
+  </div>
+</div>
+
+<main>
+<!-- ───────── HERO (배경 사진 슬라이드, 슬로건, 하단 슬라이드 바/모집 상태) ───────── -->
+<section class="hero" id="top">
+  <div class="hero-slides" aria-hidden="true">
+    <img class="hero-slide is-active" src="assets/slide-1.jpg" alt="">
+    <img class="hero-slide" src="assets/slide-2.jpg" alt="">
+    <img class="hero-slide" src="assets/slide-3.jpg" alt="">
+    <img class="hero-slide" src="assets/slide-4.jpg" alt="">
+    <img class="hero-slide" src="assets/slide-5.jpg" alt="">
+    <img class="hero-slide" src="assets/slide-6.jpg" alt="">
+    <img class="hero-slide" src="assets/slide-7.jpg" alt="">
+  </div>
+  <div class="hero-shade"></div>
+
+  <div class="wrap hero-in">
+    <h1><span>Success unrecorded.</span><span>Failure unrecorded.</span><span class="strong">Assets unrecorded.</span></h1>
+    <p class="lead">의뢰의 목적이나 적법성은 묻지 않습니다. 보수가 확인되면 조건 없이 투입되어, 성공도 실패도 흔적도 기록 없이 끝냅니다.</p>
+  </div>
+
+  <div class="legend">
+    <div class="wrap legend-in mono">
+      <span id="slideCounter"><b>01 / 07</b> · 전술 컨설팅</span>
+      <div class="slide-bars" id="slideBars" aria-label="슬라이드 선택"></div>
+      <span class="status"><i class="dot"></i>Recruitment open · 공개채용</span>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── WHO WE ARE (커뮤니티 이름 뜻 및 소개) ───────── -->
+<section class="sec ao-showcase" id="about">
+  <div class="wrap">
+    <div class="trust-intro">
+      <div class="trust-head">
+        <img class="trust-logo" src="assets/emblem.png" alt="Terramars Tactical 엠블럼">
+        <div class="trust-title">
+          <span>18년 이상의</span>
+          <strong>무기록 작전 수행과 자산 보호</strong>
+        </div>
+      </div>
+      <p class="trust-desc">
+        2008년 미국령 버진아일랜드 세인트토머스 설립 이래, Terramars Tactical은 국가와 기업, 주요 단체가 직면한 가장 민감하고 복잡한 위기 속에서 흔적 없는 해결책을 제공해 왔습니다. 당사는 독립 정보기관 수준의 정보 수집·분석 역량과 전략·전술 연구, 항공 정찰, 핵심 에너지·인프라 자산 보호 서비스를 통합적으로 운용합니다. 18년간 단 한 건의 계약 내역이나 의뢰인 신원도 외부에 노출된 적 없는 절대적 기밀 유지를 바탕으로, 어떤 불안정한 지역에서도 의뢰인의 이익을 완수하는 데 필요한 실행력과 규모를 제공합니다.
+      </p>
+    </div>
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">GLOBAL OPERATIONS HUB</p>
+        <h2 class="h2">글로벌 운영 거점</h2>
+      </div>
+    </div>
+    <div class="region-grid">
+      <div class="region-card" tabindex="0">
+        <img src="assets/hub-americas.jpg" alt="아메리카 야경 위성 이미지">
+        <div class="region-bar">
+          <span class="region-title">아메리카</span>
+          <span class="region-arrow" aria-hidden="true">→</span>
+        </div>
+        <div class="region-overlay">
+          <strong>북미:</strong>
+          <p>세인트토머스 본사 TTAC 작전통제센터 마이애미 해상거점 워싱턴 전략연락소 카리브 전술기지</p>
+        </div>
+      </div>
+
+      <div class="region-card" tabindex="0">
+        <img src="assets/hub-emea.jpg" alt="유럽 및 중동 야경 위성 이미지">
+        <div class="region-bar">
+          <span class="region-title">유럽 및 중동</span>
+          <span class="region-arrow" aria-hidden="true">→</span>
+        </div>
+        <div class="region-overlay">
+          <strong>유럽 및 중동:</strong>
+          <p>런던 리스크거점 취리히 기밀보안소 두바이 물류거점 프랑크푸르트 정보분석실 지중해 해상거점</p>
+        </div>
+      </div>
+
+      <div class="region-card" tabindex="0">
+        <img src="assets/hub-apac.jpg" alt="인도-태평양 야경 위성 이미지">
+        <div class="region-bar">
+          <span class="region-title">인도-태평양</span>
+          <span class="region-arrow" aria-hidden="true">→</span>
+        </div>
+        <div class="region-overlay">
+          <strong>인도-태평양:</strong>
+          <p>싱가포르 해상통제소 도쿄 인프라보호실 마닐라 전초거점 시드니 정찰거점 인도양 감시센터</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── AREAS OF OPERATION (2분할 스플릿 레이아웃 - 검정 테마 + 좌하단/우상단 은은한 퍼짐) ───────── -->
+<section class="ao" id="ao">
+  <div class="ao-split">
+    <div class="ao-media">
+      <img src="assets/ao-field-sunset.jpg" alt="석양 아래 현장 전개 중인 대원들">
+    </div>
+
+    <div class="ao-panel">
+      <h2 class="h2">우리의 약속</h2>
+      <p class="lead">최고 품질의 전술 교육, 작전 지원 및 맞춤형 서비스를 제공합니다.</p>
+      <div class="ao-cta-wrap">
+        <a class="ao-box-btn" href="our-commitment.html">우리의 약속</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── OUR CODE (화이트 배경 + 4열 카드 레이아웃 · 한 화면 균형 맞춤) ───────── -->
+<section class="sec code" id="code">
+  <div class="wrap code-in">
+    <div class="code-head">
+      <h2 class="code-title">포괄적인 역량</h2>
+      <p class="code-sub">무기록 전장 대응과 자산 보호</p>
+      <p class="code-desc">기록과 흔적을 남기지 않는 완수, 그리고 핵심 자산의 완벽한 보호. 바로 이 지점에서 의뢰인들은 Terramars Tactical을 선택합니다. 현장 숙련도와 정찰·정보 역량, 철저한 기밀 유지가 모든 임무의 답이 됩니다.</p>
+    </div>
+
+    <div class="code-cards">
+      <div class="code-card">
+        <img src="assets/slide-2.jpg" alt="대원 및 전문가 이미지">
+        <div class="code-card-body">
+          <h3>대원 및 전문가</h3>
+          <p>보수 확인 즉시 조건 없이 투입되는 실전형 요원</p>
+          <span class="code-card-link" role="button" tabindex="0" aria-disabled="true">인력 보기 <span class="ar" aria-hidden="true">→</span></span>
+        </div>
+      </div>
+
+      <div class="code-card">
+        <img src="assets/equipment-railink.jpg" alt="운용 장비 이미지" style="object-position: 32% center;">
+        <div class="code-card-body">
+          <h3>운용 장비</h3>
+          <p>임무 환경에 맞춰 통합 운용되는 전술·정찰 장비 체계</p>
+          <span class="code-card-link" role="button" tabindex="0" aria-disabled="true">장비 안내 <span class="ar" aria-hidden="true">→</span></span>
+        </div>
+      </div>
+
+      <div class="code-card">
+        <img src="assets/slide-3.jpg" alt="제공 서비스 이미지" style="object-position: 16% 24%;">
+        <div class="code-card-body">
+          <h3>제공 서비스</h3>
+          <p>민감한 작전 수행과 핵심 인프라·자산의 흔적 없는 보호</p>
+          <span class="code-card-link" role="button" tabindex="0" aria-disabled="true">서비스 안내 <span class="ar" aria-hidden="true">→</span></span>
+        </div>
+      </div>
+
+      <div class="code-card">
+        <img src="assets/slide-1.jpg" alt="전술 컨설팅 이미지">
+        <div class="code-card-body">
+          <h3>전술 컨설팅</h3>
+          <p>현장 상황과 임무 목적에 맞춘 실전 중심 전술 교육</p>
+          <span class="code-card-link" role="button" tabindex="0" aria-disabled="true">컨설팅 안내 <span class="ar" aria-hidden="true">→</span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── FLAGSHIP TECH (Terramars Technology 독자 작전통제 체계 · 4분할 배경) ───────── -->
+<section class="tech-banner" id="tech">
+  <div class="tech-bg-grid" aria-hidden="true">
+    <div class="tech-bg-cell"><img class="tech-bg tech-bg--nvg" src="assets/ttac-nvg.png" alt=""></div>
+    <div class="tech-bg-cell"><img class="tech-bg tech-bg--mh60" src="assets/ttac-mh60.png" alt=""></div>
+    <div class="tech-bg-cell"><img class="tech-bg tech-bg--atak" src="assets/ttac-atak.png" alt=""></div>
+    <div class="tech-bg-cell"><img class="tech-bg tech-bg--mh6" src="assets/ttac-mh6.png" alt=""></div>
+  </div>
+  <div class="tech-shade"></div>
+  <div class="wrap tech-in">
+    <h2 class="tech-mark">TTAC<sup class="tech-tm">TM</sup></h2>
+    <p class="tech-sub">TERRAMARS TACTICAL AIR-GROUND COMMAND GRID</p>
+    <p class="tech-copy">ATAK을 통한 실시간 위치·경로 공유와 무전 연동으로 지상과 항공 팀이 긴밀하게 연계되며, FGPNVG 다중 광학 모드를 통해 주·야간 환경에서 표적과 전장 상황을 신속하게 파악할 수 있습니다. MH-60의 DIRCM 방어 운용과 MH-6의 APKWS 레이저 유도 타격 및 주간·IR 센서 지원까지 하나의 통합 작전망으로 지휘합니다.</p>
+    <div class="tech-cta">
+      <a class="btn btn-solid" href="" role="button">작전 체계 보기 <span class="ar">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── ACTIVITIES (Constellis 스타일 1칸 무한 순환 캐러셀 · 파란 제목 제거 · 검은 Read More) ───────── -->
+<section class="sec" id="activities">
+  <div class="wrap">
+    <div class="act-head">
+      <div class="act-head-left">
+        <h2 class="h2">주요 인사이트</h2>
+      </div>
+      <a class="act-all" href="">View All Activities <span class="ar-circle" aria-hidden="true">→</span></a>
+    </div>
+
+    <div class="act-stage">
+      <button class="act-edge-btn act-edge-btn--prev" id="actEdgePrev" type="button" aria-label="이전 활동 카드">
+        <svg viewBox="0 0 18 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="14 4 4 16 14 28"></polyline>
+        </svg>
+      </button>
+      <div class="act-viewport" id="actViewport">
+        <div class="act-track" id="actTrack">
+          <!-- 사진을 넣으려면 각 .act-thumb의 data-img="경로"에 파일 경로를 입력하세요. -->
+          <div class="act-slide">
+            <a class="act-card" href="">
+              <div class="act-thumb" data-img="assets/valencia.png">
+                <canvas data-pattern="ops" data-seed="11" aria-hidden="true"></canvas>
+              </div>
+              <p class="act-desc">TTAC, 발렌시아 물류 호송단 보호 지원 계약 수주</p>
+              <span class="act-more">Read More <span class="ar-circle" aria-hidden="true">→</span></span>
+            </a>
+          </div>
+
+          <div class="act-slide">
+            <a class="act-card" href="">
+              <div class="act-thumb" data-img="assets/vortex_energy.png">
+                <canvas data-pattern="training" data-seed="23" aria-hidden="true"></canvas>
+              </div>
+              <p class="act-desc">TTAC, 볼텍스 에너지 파이프라인 보호 지원 계약 수주</p>
+              <span class="act-more">Read More <span class="ar-circle" aria-hidden="true">→</span></span>
+            </a>
+          </div>
+
+          <div class="act-slide">
+            <a class="act-card" href="">
+              <div class="act-thumb" data-img="assets/san_marco.png">
+                <canvas data-pattern="units" data-seed="5" aria-hidden="true"></canvas>
+              </div>
+              <p class="act-desc">TTAC, 산마르코 항만청 해상 보안 지원을 위한 계약 수주</p>
+              <span class="act-more">Read More <span class="ar-circle" aria-hidden="true">→</span></span>
+            </a>
+          </div>
+
+          <div class="act-slide">
+            <a class="act-card" href="">
+              <div class="act-thumb" data-img="assets/veritas_bio.png">
+                <canvas data-pattern="signal" data-seed="31" aria-hidden="true"></canvas>
+              </div>
+              <p class="act-desc">TTAC, 베리타스 바이오 특수 화물 운송 지원을 위한 계약 수주</p>
+              <span class="act-more">Read More <span class="ar-circle" aria-hidden="true">→</span></span>
+            </a>
+          </div>
+
+          <div class="act-slide">
+            <a class="act-card" href="">
+              <div class="act-thumb" data-img="assets/slide-2.jpg">
+                <canvas data-pattern="topo" data-seed="47" aria-hidden="true"></canvas>
+              </div>
+              <p class="act-desc">TTAC, 12월 하반기 공개채용 진행</p>
+              <span class="act-more">Read More <span class="ar-circle" aria-hidden="true">→</span></span>
+            </a>
+          </div>
+
+          <div class="act-slide">
+            <a class="act-card" href="">
+              <div class="act-thumb" data-img="assets/slide-1.jpg">
+                <canvas data-pattern="ops" data-seed="61" aria-hidden="true"></canvas>
+              </div>
+              <p class="act-desc">TTAC, ROK-SF와 전술 컨설팅을 위한 계약 수주</p>
+              <span class="act-more">Read More <span class="ar-circle" aria-hidden="true">→</span></span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <button class="act-edge-btn act-edge-btn--next" id="actEdgeNext" type="button" aria-label="다음 활동 카드">
+        <svg viewBox="0 0 18 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="4 4 14 16 4 28"></polyline>
+        </svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── ENLISTMENT (흰색 영역 왼쪽 밀착 대형 사진 + 우측 가로로 넓은 텍스트) ───────── -->
+<section class="pipe" id="pipeline">
+  <div class="pipe-split">
+    <div class="pipe-media">
+      <img src="assets/slide-2.jpg" alt="현장 지휘 및 임무 수행 장면">
+    </div>
+    <div class="pipe-panel">
+      <h2 class="pipe-title">글로벌 작전팀에 합류할 기회를 살펴보세요.</h2>
+      <p class="pipe-quote">“우리가 찾는 사람은 남들이 멈추는 곳에서 한 걸음 더 나아가는 사람, 혼란 속에서도 냉정하게 판단하고 맡은 임무를 끝까지 완수하는 사람입니다. 우리 대원들은 세계에서 가장 험한 땅에서 일합니다. 사막의 모래폭풍 속에서, 정글의 어둠 속에서, 도시의 가로등 아래에서 의뢰인의 목표를 지켜냅니다. 쉬운 일이 아니며, 누구나 할 수 있는 일도 아닙니다. 그러나 우리는 대원 한 사람 한 사람에게 세계 최고의 장비와 훈련, 그리고 그에 걸맞은 보상을 약속합니다. 우리는 당신이 어디에서 왔는지, 과거에 무엇을 했는지 묻지 않습니다. 오직 당신이 앞으로 무엇을 증명할 수 있는지만을 봅니다. 당신의 경력이 더 이상 인정받지 못한다고 느낀다면, 당신의 능력이 더 큰 무대를 원한다면, 이제 우리와 함께할 때입니다. Terramars Tactical에서 당신의 다음 임무가 기다리고 있습니다.”</p>
+      <p class="pipe-author">— CEO, Richard Bowman</p>
+      <a class="pipe-cta" href="https://discord.gg/hF3UuhpFxF" target="_blank" rel="noopener">여기에서 커리어를 시작하세요</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ───────── FOOTER (참고 영상 스타일: 좌측 로고/SNS아이콘/연락처 + 우측 다단 네비게이션) ───────── -->
+<footer class="ftr" id="footer">
+  <div class="wrap ftr-grid">
+    <div class="ftr-brand">
+      <div class="ftr-logo-row">
+        <img src="assets/emblem.png" alt="Terramars Tactical 엠블럼" width="431" height="472">
+        <div class="ftr-brand-name">
+          <b>Terramars Tactical</b>
+          <span>땅과 바다, 어떤 전장에서도.</span>
+        </div>
+      </div>
+
+      <!-- SNS 아이콘 모음 (원하는 URL로 교체 가능) -->
+      <div class="social" aria-label="소셜 미디어 링크">
+        <a href="https://discord.gg/hF3UuhpFxF" target="_blank" rel="noopener" aria-label="Discord" title="Discord">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+          </svg>
+        </a>
+        <a href="" aria-label="YouTube" title="YouTube">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+          </svg>
+        </a>
+        <a href="" aria-label="Instagram" title="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+          </svg>
+        </a>
+        <a href="" aria-label="X" title="X">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+          </svg>
+        </a>
+      </div>
+
+      <!-- 연락처 블록 (필요에 맞게 번호/이메일 수정) -->
+      <div class="ftr-contacts">
+        <a href="">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span>+1 595 959 5959</span>
+        </a>
+        <a href="">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2"/>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+          </svg>
+          <span>support@terramarstac.com</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- 열 2: Quick Links / Community -->
+    <div class="ftr-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="">회사 소개</a></li>
+        <li><a href="">우리의 원칙</a></li>
+        <li><a href="">활동 영역</a></li>
+        <li><a href="">TTAC 작전 체계</a></li>
+      </ul>
+    </div>
+
+    <!-- 열 3: Activities -->
+    <div class="ftr-col">
+      <h4>Activities</h4>
+      <ul>
+        <li><a href="">정기 작전</a></li>
+        <li><a href="">훈련</a></li>
+        <li><a href="">편제</a></li>
+        <li><a href="">주요 인사이트</a></li>
+      </ul>
+    </div>
+
+    <!-- 열 4: Enlist & Direct Channels -->
+    <div class="ftr-col">
+      <h4>Enlist</h4>
+      <ul>
+        <li><a href="">입대 절차</a></li>
+        <li><a href="">입사 신청</a></li>
+        <li><a href="">디스코드 입대 채널</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="wrap ftr-bot">
+    <span>© 2026 Terramars Tactical.</span>
+    <div class="ftr-bot-links">
+      <a href="">채용 안내</a>
+      <a href="#top" class="back-to-top">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const DPR = () => Math.min(window.devicePixelRatio || 1, 2);
+
+  /* ── 헤더 드롭다운 겹침 방지 & 선택/호버 유지 ── */
+  const subItems = [...document.querySelectorAll('.menu .has-sub')];
+  const closeAllSubs = exceptItem => {
+    subItems.forEach(item => {
+      if (item !== exceptItem) {
+        item.classList.remove('is-open');
+        const trigger = item.querySelector(':scope > a');
+        if (trigger && document.activeElement && item.contains(document.activeElement)) {
+          trigger.blur();
+        }
+      }
+    });
+  };
+
+  subItems.forEach(item => {
+    item.addEventListener('mouseenter', () => {
+      closeAllSubs(item);
+      item.classList.add('is-open');
+    });
+    item.addEventListener('mouseleave', () => {
+      item.classList.remove('is-open');
+    });
+  });
+
+  document.addEventListener('click', e => {
+    const clickedSubItem = e.target.closest('.menu .has-sub');
+    closeAllSubs(clickedSubItem);
+  });
+
+  /* ── header & mobile menu ── */
+  const hdr = document.getElementById('hdr');
+  const onScroll = () => hdr.classList.toggle('is-solid', window.scrollY > 24);
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  const burger = document.getElementById('burger'), mnav = document.getElementById('mnav');
+  const setMenu = open => {
+    mnav.hidden = !open;
+    burger.setAttribute('aria-expanded', String(open));
+    burger.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+    burger.classList.toggle('is-open', open);
+    hdr.classList.toggle('menu-open', open);
+    document.documentElement.classList.toggle('lock', open);
+  };
+  burger.addEventListener('click', () => setMenu(mnav.hidden));
+  mnav.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+  addEventListener('keydown', e => {
+    if (e.key === 'Escape') {
+      closeAllSubs(null);
+      if (!mnav.hidden) { setMenu(false); burger.focus(); }
+    }
+  });
+  matchMedia('(min-width: 1181px)').addEventListener('change', e => { if (e.matches) setMenu(false); });
+
+  /* ── hero slideshow + 하단 슬라이드 바/캡션 동기화 ── */
+  const SLIDE_INTERVAL = 5500;
+  const slides = [...document.querySelectorAll('.hero-slide')];
+  const counter = document.getElementById('slideCounter');
+  const barsWrap = document.getElementById('slideBars');
+  const captions = [
+    '전술 컨설팅',
+    '야간 전투',
+    '항공',
+    '근접전투',
+    '침투',
+    '정보 수집',
+    '정보 수집'
+  ];
+
+  if (slides.length > 0) {
+    let idx = Math.max(0, slides.findIndex(el => el.classList.contains('is-active')));
+    let timer = null;
+
+    const bars = slides.map((_, i) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'slide-bar' + (i === idx ? ' is-active' : '');
+      btn.setAttribute('aria-label', `${i + 1}번 슬라이드 보기`);
+      btn.addEventListener('click', () => {
+        goToSlide(i);
+        restartTimer();
+      });
+      barsWrap.appendChild(btn);
+      return btn;
+    });
+
+    const renderSlideState = () => {
+      slides.forEach((el, i) => el.classList.toggle('is-active', i === idx));
+      bars.forEach((b, i) => b.classList.toggle('is-active', i === idx));
+      if (counter) {
+        const num = String(idx + 1).padStart(2, '0');
+        const total = String(slides.length).padStart(2, '0');
+        const label = captions[idx] || `SLIDE ${num}`;
+        counter.innerHTML = `<b>${num} / ${total}</b> · ${label}`;
+      }
+    };
+
+    const goToSlide = nextIdx => {
+      idx = (nextIdx + slides.length) % slides.length;
+      renderSlideState();
+    };
+
+    const restartTimer = () => {
+      if (timer) clearInterval(timer);
+      if (slides.length > 1 && !reduce) {
+        timer = setInterval(() => goToSlide(idx + 1), SLIDE_INTERVAL);
+      }
+    };
+
+    renderSlideState();
+    restartTimer();
+  }
+
+  /* ── noise ── */
+  function rng(a) { return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  function perlin(seed) {
+    const r = rng(seed), a = [...Array(256).keys()];
+    for (let i = 255; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+    const p = new Uint8Array(512); for (let i = 0; i < 512; i++) p[i] = a[i & 255];
+    const G = [[1,1],[-1,1],[1,-1],[-1,-1],[1,0],[-1,0],[0,1],[0,-1]];
+    const fade = t => t * t * t * (t * (t * 6 - 15) + 10);
+    const dot = (h, x, y) => { const g = G[h & 7]; return g[0] * x + g[1] * y; };
+    return (x, y) => {
+      const xi = Math.floor(x), yi = Math.floor(y), X = xi & 255, Y = yi & 255; x -= xi; y -= yi;
+      const u = fade(x), v = fade(y);
+      const aa = p[X + p[Y]], ab = p[X + p[Y + 1]], ba = p[X + 1 + p[Y]], bb = p[X + 1 + p[Y + 1]];
+      const l1 = dot(aa, x, y) + u * (dot(ba, x - 1, y) - dot(aa, x, y));
+      const l2 = dot(ab, x, y - 1) + u * (dot(bb, x - 1, y - 1) - dot(ab, x, y - 1));
+      return l1 + v * (l2 - l1);
+    };
+  }
+  const fbm = (n, x, y) => { let v = 0, a = .5, f = 1; for (let o = 0; o < 4; o++) { v += a * n(x * f, y * f); f *= 2.03; a *= .5; } return v; };
+
+  /* ── marching squares ── */
+  function march(c, v, cols, rows, cell, L) {
+    const W = cols + 1;
+    for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++) {
+      const a = v[j * W + i], b = v[j * W + i + 1], cc = v[(j + 1) * W + i + 1], d = v[(j + 1) * W + i];
+      const k = (a > L ? 8 : 0) | (b > L ? 4 : 0) | (cc > L ? 2 : 0) | (d > L ? 1 : 0);
+      if (k === 0 || k === 15) continue;
+      const x = i * cell, y = j * cell;
+      const tx = x + cell * (L - a) / (b - a), ry = y + cell * (L - b) / (cc - b);
+      const bx = x + cell * (L - d) / (cc - d), ly = y + cell * (L - a) / (d - a);
+      const s = (x1, y1, x2, y2) => { c.moveTo(x1, y1); c.lineTo(x2, y2); };
+      switch (k) {
+        case 1: case 14: s(x, ly, bx, y + cell); break;
+        case 2: case 13: s(bx, y + cell, x + cell, ry); break;
+        case 3: case 12: s(x, ly, x + cell, ry); break;
+        case 4: case 11: s(tx, y, x + cell, ry); break;
+        case 5: s(tx, y, x + cell, ry); s(x, ly, bx, y + cell); break;
+        case 6: case 9: s(tx, y, bx, y + cell); break;
+        case 7: case 8: s(x, ly, tx, y); break;
+        case 10: s(x, ly, tx, y); s(bx, y + cell, x + cell, ry); break;
+      }
+    }
+  }
+  const INK = 'rgba(243,242,237,';
+  function drawTopo(c, v, cols, rows, cell, o) {
+    const W = cols + 1;
+    if (o.dotA) {
+      c.fillStyle = INK + o.dotA + ')';
+      for (let j = 0; j <= rows; j += 1) for (let i = (j & 1); i <= cols; i += 2)
+        if (v[j * W + i] < o.sea) c.fillRect(i * cell - .6, j * cell - .6, 1.2, 1.2);
+    }
+    c.setLineDash([2, 4]); c.lineWidth = .7; c.strokeStyle = INK + (o.a * 1.2) + ')';
+    c.beginPath(); for (let n = 2; n <= 6; n += 2) march(c, v, cols, rows, cell, o.sea - o.step * n); c.stroke();
+    c.setLineDash([]);
+    let k = 0;
+    for (let L = o.sea; L < o.max; L += o.step, k++) {
+      const coast = k === 0, idx = k % 5 === 0;
+      c.lineWidth = coast ? 1.4 : idx ? 1.1 : .6;
+      c.strokeStyle = INK + (coast ? o.coastA : idx ? o.idxA : o.a) + ')';
+      c.beginPath(); march(c, v, cols, rows, cell, L); c.stroke();
+    }
+  }
+
+  /* ── static patterns ── */
+  const P = {
+    topo(c, w, h, seed, soft) {
+      const na = perlin(seed), nb = perlin(seed + 9), cell = 8, sc = 1 / 300;
+      const cl = Math.ceil(w / cell), rw = Math.ceil(h / cell), v = new Float32Array((cl + 1) * (rw + 1));
+      for (let j = 0; j <= rw; j++) for (let i = 0; i <= cl; i++) {
+        const x = i * cell * sc, y = j * cell * sc;
+        v[j * (cl + 1) + i] = fbm(na, x, y) * 1.6 + nb(x * 2, y * 2) * .3 + .08;
+      }
+      const f = soft ? .55 : 1;
+      drawTopo(c, v, cl, rw, cell, { sea: 0, step: .06, max: 2, a: .12 * f, idxA: .3 * f, coastA: .5 * f, dotA: .2 * f });
+    },
+    ops(c, w, h, seed) {
+      P.topo(c, w, h, seed, true);
+      const r = rng(seed), pts = [[.1, .6], [.3, .44], [.5, .5], [.66, .28], [.84, .16]].map(([x, y]) => [x * w + (r() - .5) * 18, y * h + (r() - .5) * 14]);
+      c.strokeStyle = INK + '.85)'; c.lineWidth = 1.3; c.setLineDash([6, 5]);
+      c.beginPath(); pts.forEach(([x, y], i) => i ? c.lineTo(x, y) : c.moveTo(x, y)); c.stroke(); c.setLineDash([]);
+      c.font = '500 9px "JetBrains Mono", monospace'; c.fillStyle = INK + '.8)';
+      pts.slice(0, -1).forEach(([x, y], i) => { c.fillStyle = '#121311'; c.fillRect(x - 4, y - 4, 8, 8); c.strokeRect(x - 4, y - 4, 8, 8); c.fillStyle = INK + '.8)'; c.fillText(i ? 'WP' + i : 'LD', x + 8, y + 14); });
+      const [ox, oy] = pts[pts.length - 1];
+      c.lineWidth = 1.2; c.beginPath(); c.arc(ox, oy, 15, 0, Math.PI * 2); c.stroke();
+      c.beginPath(); c.arc(ox, oy, 26, 0, Math.PI * 2); c.strokeStyle = INK + '.35)'; c.stroke();
+      c.fillStyle = INK + '.9)'; c.fillText('OBJ', ox - 9, oy + 3);
+    },
+    training(c, w, h, seed) {
+      const r = rng(seed), cx = w * .6, cy = h * .3;
+      c.strokeStyle = INK + '.05)'; c.lineWidth = 1; c.beginPath();
+      for (let x = 0; x < w; x += 28) { c.moveTo(x + .5, 0); c.lineTo(x + .5, h); }
+      for (let y = 0; y < h; y += 28) { c.moveTo(0, y + .5); c.lineTo(w, y + .5); }
+      c.stroke();
+      for (let k = 1; k <= 10; k++) {
+        c.beginPath(); c.arc(cx, cy, k * 17, 0, Math.PI * 2);
+        c.strokeStyle = INK + (k <= 2 ? .7 : k % 2 ? .32 : .16) + ')'; c.lineWidth = k <= 2 ? 1.3 : .8; c.stroke();
+      }
+      c.strokeStyle = INK + '.22)'; c.lineWidth = .8; c.beginPath(); c.moveTo(0, cy); c.lineTo(w, cy); c.moveTo(cx, 0); c.lineTo(cx, h); c.stroke();
+      c.fillStyle = INK + '.5)';
+      for (let k = -12; k <= 12; k++) { if (!k) continue; c.fillRect(cx + k * 14 - 1, cy - 1, 2, 2); c.fillRect(cx - 1, cy + k * 14 - 1, 2, 2); }
+      c.fillStyle = INK + '.95)';
+      for (let k = 0; k < 9; k++) { const a = r() * Math.PI * 2, d = Math.pow(r(), 1.6) * 44; c.beginPath(); c.arc(cx + Math.cos(a) * d, cy + Math.sin(a) * d, 2.4, 0, Math.PI * 2); c.fill(); }
+      c.font = '500 9px "JetBrains Mono", monospace'; c.fillStyle = INK + '.6)'; c.fillText('9 / 9 HITS', cx + 30, cy - 70);
+    },
+    units(c, w, h) {
+      c.strokeStyle = INK + '.05)'; c.lineWidth = 1; c.beginPath();
+      for (let x = 0; x < w; x += 28) { c.moveTo(x + .5, 0); c.lineTo(x + .5, h); }
+      for (let y = 0; y < h; y += 28) { c.moveTo(0, y + .5); c.lineTo(w, y + .5); }
+      c.stroke();
+      const sym = (x, y, sw, sh, ech, a) => {
+        c.strokeStyle = INK + a + ')'; c.lineWidth = 1.1;
+        c.strokeRect(x - sw / 2, y - sh / 2, sw, sh);
+        c.beginPath(); c.moveTo(x - sw / 2, y - sh / 2); c.lineTo(x + sw / 2, y + sh / 2); c.moveTo(x + sw / 2, y - sh / 2); c.lineTo(x - sw / 2, y + sh / 2); c.stroke();
+        c.fillStyle = INK + a + ')';
+        if (ech === 'I') c.fillRect(x - .7, y - sh / 2 - 9, 1.4, 6);
+        else for (let k = 0; k < ech; k++) { c.beginPath(); c.arc(x + (k - (ech - 1) / 2) * 5, y - sh / 2 - 6, 1.5, 0, Math.PI * 2); c.fill(); }
+      };
+      const top = h * .13, mid = h * .3, low = h * .47;
+      const span = Math.min(w - 32, 460), x0 = (w - span) / 2, sq = span / 9;
+      const sw = Math.min(26, sq * .78), sh = sw * .66;
+      c.strokeStyle = INK + '.3)'; c.lineWidth = .8; c.beginPath();
+      c.moveTo(w / 2, top + 14); c.lineTo(w / 2, (top + mid) / 2);
+      const pxs = [0, 1, 2].map(p => x0 + sq * (p * 3 + 1.5));
+      c.moveTo(pxs[0], (top + mid) / 2); c.lineTo(pxs[2], (top + mid) / 2);
+      pxs.forEach(x => { c.moveTo(x, (top + mid) / 2); c.lineTo(x, mid - sh / 2 - 10); c.moveTo(x, mid + sh / 2); c.lineTo(x, (mid + low) / 2); c.moveTo(x - sq, (mid + low) / 2); c.lineTo(x + sq, (mid + low) / 2); });
+      for (let s = 0; s < 9; s++) { const x = x0 + sq * (s + .5); c.moveTo(x, (mid + low) / 2); c.lineTo(x, low - sh / 2 - 9); }
+      c.stroke();
+      sym(w / 2, top, sw * 1.35, sh * 1.35, 'I', .9);
+      pxs.forEach(x => sym(x, mid, sw * 1.1, sh * 1.1, 3, .75));
+      for (let s = 0; s < 9; s++) sym(x0 + sq * (s + .5), low, sw, sh, 1, .55);
+    },
+    signal(c, w, h, seed) {
+      const ox = w * .16, oy = h * .3, r = rng(seed);
+      for (let k = 1; k < 22; k++) {
+        c.beginPath(); c.arc(ox, oy, k * 15, -Math.PI * .42, Math.PI * .42);
+        c.strokeStyle = INK + Math.max(.04, .55 - k * .024) + ')'; c.lineWidth = k % 4 ? .7 : 1.2;
+        if (k % 4) c.setLineDash([2, 4]); else c.setLineDash([]);
+        c.stroke();
+      }
+      c.setLineDash([]);
+      c.fillStyle = INK + '.95)'; c.beginPath();
+      c.moveTo(ox + 3, oy - 14); c.lineTo(ox - 7, oy + 2); c.lineTo(ox - 1, oy + 2); c.lineTo(ox - 4, oy + 15); c.lineTo(ox + 7, oy - 2); c.lineTo(ox + 1, oy - 2); c.closePath(); c.fill();
+      c.strokeStyle = INK + '.6)'; c.lineWidth = 1; c.beginPath();
+      const y0 = h * .1;
+      for (let x = 0; x <= w; x += 2) { const y = y0 + Math.sin(x * .09) * 7 * Math.sin(x * .013 + r() * .2); x ? c.lineTo(x, y) : c.moveTo(x, y); }
+      c.stroke();
+      c.font = '500 9px "JetBrains Mono", monospace'; c.fillStyle = INK + '.6)'; c.fillText('NET 01 · 46.250', ox + 22, oy + 4);
+    }
+  };
+  function paint(cv) {
+    const r = cv.getBoundingClientRect(); if (r.width < 2 || r.height < 2) return;
+    const d = DPR(), w = r.width, h = r.height;
+    if (cv._w === Math.round(w) && cv._h === Math.round(h)) return;
+    cv._w = Math.round(w); cv._h = Math.round(h);
+    cv.width = Math.round(w * d); cv.height = Math.round(h * d);
+    const c = cv.getContext('2d'); c.setTransform(d, 0, 0, d, 0, 0); c.clearRect(0, 0, w, h);
+    (P[cv.dataset.pattern] || P.topo)(c, w, h, +cv.dataset.seed || 1);
+  }
+  const canv = [...document.querySelectorAll('canvas[data-pattern]')];
+  const ro = new ResizeObserver(es => es.forEach(e => paint(e.target)));
+  canv.forEach(cv => { paint(cv); ro.observe(cv); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => canv.forEach(cv => { cv._w = 0; paint(cv); }));
+
+  /* ── activities 끊김 없는 1칸 순환 캐러셀 (버그 방지 3배 복제 트랙) ── */
+  const actTrack = document.getElementById('actTrack');
+  const prevBtn = document.getElementById('actEdgePrev');
+  const nextBtn = document.getElementById('actEdgeNext');
+
+  if (actTrack && prevBtn && nextBtn) {
+    const applyActPhotos = root => {
+      root.querySelectorAll('.act-thumb').forEach(thumb => {
+        const src = (thumb.dataset.img || '').trim();
+        let img = thumb.querySelector('.act-photo');
+        if (!src) {
+          if (img) img.remove();
+          thumb.classList.remove('has-photo');
+          return;
+        }
+        if (!img) {
+          img = document.createElement('img');
+          img.className = 'act-photo';
+          img.alt = '';
+          img.loading = 'lazy';
+          thumb.insertBefore(img, thumb.firstChild);
+        }
+        if (img.getAttribute('src') !== src) {
+          img.setAttribute('src', src);
+        }
+        thumb.classList.add('has-photo');
+      });
+    };
+
+    applyActPhotos(actTrack);
+    const origSlides = [...actTrack.children];
+    const origCount = origSlides.length;
+
+    const fragBefore = document.createDocumentFragment();
+    const fragAfter = document.createDocumentFragment();
+    origSlides.forEach(slide => {
+      const c1 = slide.cloneNode(true);
+      c1.dataset.cloned = 'true';
+      fragBefore.appendChild(c1);
+
+      const c2 = slide.cloneNode(true);
+      c2.dataset.cloned = 'true';
+      fragAfter.appendChild(c2);
+    });
+    actTrack.insertBefore(fragBefore, actTrack.firstChild);
+    actTrack.appendChild(fragAfter);
+
+    const clonedCanvases = [...actTrack.querySelectorAll('.act-slide[data-cloned="true"] canvas[data-pattern]')];
+    clonedCanvases.forEach(cv => { cv._w = 0; paint(cv); ro.observe(cv); });
+
+    let pos = origCount;
+    let isMoving = false;
+    let unlockTimer = null;
+    let autoTimer = null;
+
+    const getStep = () => {
+      const first = actTrack.querySelector('.act-slide');
+      if (!first) return 0;
+      const gap = parseFloat(getComputedStyle(actTrack).gap) || 24;
+      return first.getBoundingClientRect().width + gap;
+    };
+
+    const setX = (index, animate = true) => {
+      const step = getStep();
+      if (!step) return;
+      if (!animate || reduce) {
+        actTrack.classList.add('no-anim');
+        actTrack.style.transform = `translate3d(${-index * step}px, 0, 0)`;
+        actTrack.getBoundingClientRect();
+        actTrack.classList.remove('no-anim');
+      } else {
+        actTrack.classList.remove('no-anim');
+        actTrack.style.transform = `translate3d(${-index * step}px, 0, 0)`;
+      }
+    };
+
+    const normalizePos = () => {
+      if (pos >= origCount * 2) {
+        pos -= origCount;
+        setX(pos, false);
+      } else if (pos < origCount) {
+        pos += origCount;
+        setX(pos, false);
+      }
+      isMoving = false;
+      if (unlockTimer) {
+        clearTimeout(unlockTimer);
+        unlockTimer = null;
+      }
+    };
+
+    const moveSlide = dir => {
+      if (isMoving || origCount === 0) return;
+      isMoving = true;
+      pos += dir;
+      setX(pos, true);
+      if (unlockTimer) clearTimeout(unlockTimer);
+      unlockTimer = setTimeout(normalizePos, 850);
+    };
+
+    actTrack.addEventListener('transitionend', e => {
+      if (e.target === actTrack && e.propertyName === 'transform') {
+        normalizePos();
+      }
+    });
+
+    const restartAuto = () => {
+      if (autoTimer) clearInterval(autoTimer);
+      if (!reduce && origCount > 0) {
+        autoTimer = setInterval(() => moveSlide(1), 5000);
+      }
+    };
+
+    prevBtn.addEventListener('click', () => {
+      moveSlide(-1);
+      restartAuto();
+    });
+    nextBtn.addEventListener('click', () => {
+      moveSlide(1);
+      restartAuto();
+    });
+
+    addEventListener('resize', () => {
+      normalizePos();
+      setX(pos, false);
+    }, { passive: true });
+
+    setX(pos, false);
+    restartAuto();
+  }
+})();
+</script>
+</body>
+</html>
