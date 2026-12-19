@@ -1,0 +1,1308 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Our Commitment · Terramars Tactical</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Terramars Tactical, LLC 우리의 약속(Our Commitment). 작전 품질 보증, 기업 윤리 및 비밀유지 원칙, 컴플라이언스 신고 체계, 인권 보호 정책, 국제 표준 및 인증 기준을 안내합니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Jost:wght@300;400;500;600&display=swap">
+<style>
+:root{
+  --ink:#0B0B0A;
+  --ink-2:#121311;
+  --ink-3:#1B1C19;
+  --bone:#F3F2ED;
+  --bone-2:#CFCEC6;
+  --fog:#96968E;
+  --line:rgba(243,242,237,.12);
+  --line-2:rgba(243,242,237,.28);
+  --sand:#CBBF9B;
+  --f-display:"Jost","IBM Plex Sans KR","Futura","Century Gothic","Avenir Next",system-ui,sans-serif;
+  --f-body:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+  --f-mono:"JetBrains Mono","IBM Plex Sans KR",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --wrap:1320px;
+  --gut:clamp(16px,4vw,56px);
+  --hdr:76px;
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{background:var(--ink);scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html.lock{overflow:hidden}
+body{
+  margin:0;
+  background:var(--ink);
+  color:var(--bone);
+  font-family:var(--f-body);
+  font-size:16px;
+  line-height:1.75;
+  overflow-x:clip;
+  -webkit-font-smoothing:antialiased;
+  word-break:keep-all;
+  overflow-wrap:break-word;
+}
+html, body{
+  font-family:'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  text-rendering:geometricPrecision;
+}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--ink)}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--sand);outline-offset:3px}
+h1,h2,h3,h4,p,ul,ol,blockquote{margin:0}
+
+.wrap{width:100%;max-width:var(--wrap);margin-inline:auto;padding-left:max(var(--gut),env(safe-area-inset-left,0px));padding-right:max(var(--gut),env(safe-area-inset-right,0px))}
+.mono{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase}
+
+/* ── HEADER ── */
+.hdr{position:fixed;top:0;left:0;right:0;z-index:50;padding-top:env(safe-area-inset-top,0px);border-bottom:1.3px solid rgba(255,245,245,.582);transition:background .3s,border-color .3s}
+.hdr.is-solid,.hdr.menu-open{background:rgba(11,11,10,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom-color:var(--line)}
+.hdr-in{height:var(--hdr);display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{flex:none}
+.brand img{height:54px;width:auto}
+.menu{margin-left:auto}
+.menu>ul{list-style:none;padding:0;margin:0;display:flex;align-items:center}
+.menu li{position:relative}
+.menu>ul>li:last-child>a{padding-right:0}
+.menu>ul>li:last-child>a::after{right:0}
+.menu>ul>li>a{position:relative;display:flex;align-items:center;gap:7px;height:var(--hdr);padding:0 14px;font-family:var(--f-display);font-weight:500;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--bone-2);white-space:nowrap;transition:color .2s}
+.menu>ul>li>a::after{content:"";position:absolute;left:14px;right:14px;bottom:22px;height:1px;background:var(--bone);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.menu>ul>li:hover>a,
+.menu>ul>li.is-open>a,
+.menu>ul>li.is-selected>a{color:var(--bone)}
+.menu>ul>li:hover>a::after,
+.menu>ul>li.is-open>a::after,
+.menu>ul>li.is-selected>a::after{transform:scaleX(1)}
+.caret{width:6.5px;height:6.5px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg);opacity:.6;flex:none}
+.sub{position:absolute;top:calc(100% - 8px);left:4px;min-width:340px;background:var(--ink-2);border:1px solid var(--line);border-top:1px solid var(--bone);padding:10px 0;z-index:60;visibility:hidden;opacity:0;pointer-events:none;transform:translateY(6px);transition:opacity .18s,transform .18s,visibility .18s}
+.has-sub:hover .sub,
+.has-sub.is-open .sub{visibility:visible;opacity:1;pointer-events:auto;transform:none}
+.menu>ul>li:nth-last-child(-n+3) .sub{left:auto;right:0}
+.sub a{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:10px 20px;font-size:14.5px;color:var(--bone-2);white-space:nowrap;transition:background .15s,color .15s}
+.sub a span{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.14em;color:var(--fog)}
+.sub a:hover,
+.sub a.is-selected{background:var(--ink-3);color:var(--bone)}
+.hdr-act{display:flex;align-items:center;gap:10px;flex:none}
+.burger{display:none;width:44px;height:44px;background:none;border:1px solid var(--line-2);cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.burger i{display:block;width:18px;height:1.5px;background:var(--bone);transition:transform .25s}
+.burger.is-open i:first-child{transform:translateY(3.75px) rotate(45deg)}
+.burger.is-open i:last-child{transform:translateY(-3.75px) rotate(-45deg)}
+.mnav{position:fixed;inset:0;z-index:49;background:var(--ink);overflow-y:auto;padding-top:calc(var(--hdr) + env(safe-area-inset-top,0px) + 20px);padding-bottom:calc(32px + env(safe-area-inset-bottom,0px))}
+.mnav nav{display:grid;gap:28px;margin-bottom:36px}
+.mgroup{display:grid;gap:6px;padding-bottom:24px;border-bottom:1px solid var(--line)}
+.mgroup .mtop{font-family:var(--f-display);font-size:30px;font-weight:400;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
+.mgroup a:not(.mtop){color:var(--bone-2);font-size:16px;padding:4px 0}
+.mgroup a.is-selected{color:var(--sand)}
+
+/* ── 1. HERO ("우리의 약속") ── */
+.cmt-hero{
+  position:relative;
+  min-height:clamp(460px,62vh,640px);
+  display:flex;
+  align-items:center;
+  overflow:hidden;
+  isolation:isolate;
+  background:var(--ink);
+  border-bottom:1px solid var(--line);
+}
+.cmt-hero-bg{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center 32%;
+  z-index:-2;
+  filter:grayscale(35%) contrast(1.06) brightness(.78);
+}
+.cmt-hero-shade{
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  pointer-events:none;
+  background:
+    linear-gradient(90deg, rgba(11,11,10,.94) 0%, rgba(11,11,10,.76) 45%, rgba(11,11,10,.32) 100%),
+    linear-gradient(0deg, #0B0B0A 0%, rgba(11,11,10,.15) 45%, rgba(11,11,10,.72) 100%);
+}
+.cmt-hero-in{
+  padding-top:calc(var(--hdr) + 48px);
+  padding-bottom:48px;
+}
+.cmt-hero h1{
+  font-family:var(--f-display);
+  font-weight:500;
+  font-size:clamp(44px,5vw,68px);
+  line-height:1.15;
+  letter-spacing:-.02em;
+  color:var(--bone);
+}
+
+/* ── 2~5. 교차 2컬럼 섹션 (밝은 아이보리 / 회색 교차, 경계선 없음) ── */
+.cmt-sec{
+  padding-block:clamp(92px,10vw,148px);
+  color:var(--ink);
+  border:0;
+}
+.cmt-sec--a{
+  background:var(--bone);
+}
+.cmt-sec--b{
+  background:#DEDED9;
+}
+.cmt-grid{
+  max-width:1280px;
+  margin-inline:auto;
+  display:grid;
+  grid-template-columns:minmax(0,540px) minmax(0,1fr);
+  gap:clamp(44px,6vw,108px);
+  align-items:center;
+}
+.cmt-grid--reverse{
+  grid-template-columns:minmax(0,1fr) minmax(0,540px);
+}
+.cmt-grid--reverse .cmt-media{
+  order:2;
+}
+.cmt-grid--reverse .cmt-copy{
+  order:1;
+}
+.cmt-media{
+  position:relative;
+  width:100%;
+  max-width:540px;
+  justify-self:center;
+  border-radius:14px;
+  overflow:hidden;
+  aspect-ratio:4/4.35;
+  background:var(--ink-2);
+  box-shadow:0 20px 48px rgba(11,11,10,.16);
+}
+.cmt-media img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center 22%;
+}
+.cmt-copy{
+  display:grid;
+  justify-items:start;
+  gap:18px;
+  max-width:680px;
+}
+.cmt-kicker{
+  font-size:clamp(18px,1.35vw,21px);
+  font-weight:700;
+  line-height:1.45;
+  letter-spacing:-.015em;
+  color:#2B2B27;
+}
+.cmt-heading{
+  font-weight:700;
+  font-size:clamp(26px,2.5vw,38px);
+  line-height:1.28;
+  letter-spacing:-.025em;
+  color:#0B0B0A;
+  max-width:24ch;
+}
+.cmt-body{
+  font-size:clamp(16px,1.15vw,17.5px);
+  line-height:1.88;
+  color:#2B2B27;
+}
+.cmt-more-panel{
+  display:grid;
+  grid-template-rows:0fr;
+  opacity:0;
+  transition:grid-template-rows .36s cubic-bezier(.22,1,.36,1),opacity .28s ease;
+  width:100%;
+}
+.cmt-more-panel.is-open{
+  grid-template-rows:1fr;
+  opacity:1;
+}
+.cmt-more-inner{
+  overflow:hidden;
+  display:grid;
+  gap:12px;
+  font-size:clamp(15.5px,1.1vw,16.8px);
+  line-height:1.85;
+  color:#2B2B27;
+}
+.cmt-more-inner p:first-child{
+  padding-top:4px;
+}
+.cmt-toggle{
+  margin-top:6px;
+  padding:4px 2px;
+  background:none;
+  border:0;
+  border-bottom:1px solid transparent;
+  font-size:15.5px;
+  font-weight:600;
+  color:#0B0B0A;
+  cursor:pointer;
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  transition:color .2s,border-color .2s;
+}
+.cmt-toggle:hover,
+.cmt-toggle.is-selected{
+  color:#0B0B0A;
+  border-bottom-color:#0B0B0A;
+}
+
+/* 인권 보호 정책 선택 버튼 목록 */
+.policy-list{
+  margin-top:12px;
+  display:grid;
+  gap:12px;
+  width:min(100%,440px);
+}
+.policy-btn{
+  width:100%;
+  padding:15px 20px;
+  border-radius:10px;
+  border:1px solid rgba(11,11,10,.16);
+  background:rgba(243,242,237,.86);
+  color:#2B2B27;
+  font-size:15.5px;
+  font-weight:600;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  text-align:left;
+  cursor:pointer;
+  transition:background .2s,border-color .2s,transform .2s,box-shadow .2s;
+}
+.policy-btn:hover{
+  background:var(--bone);
+  border-color:rgba(11,11,10,.36);
+  transform:translateY(-1px);
+}
+.policy-btn.is-selected{
+  background:var(--ink);
+  color:var(--bone);
+  border-color:var(--ink);
+  box-shadow:0 8px 20px rgba(11,11,10,.18);
+}
+.policy-badge{
+  width:22px;
+  height:22px;
+  border-radius:50%;
+  background:var(--ink);
+  color:var(--bone);
+  font-size:12px;
+  font-weight:700;
+  line-height:1;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  flex:none;
+  transition:background .2s,color .2s;
+}
+.policy-badge span{
+  display:block;
+  line-height:1;
+  transform:translateY(-0.5px);
+}
+.policy-btn.is-selected .policy-badge{
+  background:var(--sand);
+  color:var(--ink);
+}
+.policy-note{
+  margin-top:4px;
+  min-height:22px;
+  font-size:14px;
+  font-weight:500;
+  color:#2B2B27;
+}
+
+/* ── 6. 표준 및 인증 다크 배너 (스크롤 시 배경 사진 고정) ── */
+.std-banner{
+  position:relative;
+  min-height:clamp(380px,46vh,500px);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  overflow:hidden;
+  isolation:isolate;
+  background-color:var(--ink);
+  background-image:url("assets/slide-5.jpg");
+  background-position:center 35%;
+  background-size:cover;
+  background-repeat:no-repeat;
+  background-attachment:fixed;
+  color:var(--bone);
+}
+.std-banner-shade{
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  pointer-events:none;
+  filter:grayscale(35%) contrast(1.06);
+  background:linear-gradient(180deg, rgba(11,11,10,.76) 0%, rgba(11,11,10,.86) 100%);
+}
+.std-banner-in{
+  padding-block:72px;
+  max-width:880px;
+  display:grid;
+  justify-items:center;
+  gap:14px;
+}
+.std-kicker{
+  font-size:clamp(18px,1.35vw,21px);
+  font-weight:700;
+  color:var(--sand);
+}
+.std-heading{
+  font-weight:700;
+  font-size:clamp(26px,2.8vw,38px);
+  line-height:1.28;
+  letter-spacing:-.025em;
+  color:var(--bone);
+}
+.std-desc{
+  font-size:clamp(14.5px,1.05vw,16px);
+  line-height:1.85;
+  color:var(--bone-2);
+  max-width:70ch;
+}
+
+/* ── 7. 인증 배지 슬라이더 (하단 정렬 + 드래그 이동 + 선택 불가) ── */
+.cert-strip{
+  background:#FFFFFF;
+  color:var(--ink);
+  padding-top:clamp(76px,8vw,108px);
+  padding-bottom:clamp(18px,2.2vw,28px);
+  -webkit-user-select:none;
+  user-select:none;
+}
+.cert-wrap{
+  max-width:980px;
+  margin-inline:auto;
+  display:grid;
+  grid-template-columns:36px minmax(0,1fr) 36px;
+  align-items:flex-end;
+  gap:24px;
+}
+.cert-arrow{
+  width:36px;
+  height:36px;
+  padding:0;
+  margin-bottom:14px;
+  border:0;
+  background:transparent;
+  color:#1E3A5F;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  cursor:pointer;
+  -webkit-user-select:none;
+  user-select:none;
+  transition:color .2s,opacity .2s,transform .2s;
+}
+.cert-arrow svg{
+  width:24px;
+  height:24px;
+  display:block;
+}
+.cert-arrow:hover{
+  color:var(--ink);
+  transform:scale(1.08);
+}
+.cert-viewport{
+  overflow:hidden;
+  cursor:grab;
+  touch-action:pan-y;
+  -webkit-user-select:none;
+  user-select:none;
+}
+.cert-viewport.is-dragging{
+  cursor:grabbing;
+}
+.cert-track{
+  display:flex;
+  align-items:flex-end;
+  gap:36px;
+  transition:transform .38s cubic-bezier(.22,1,.36,1);
+  will-change:transform;
+}
+.cert-card{
+  flex:0 0 calc((100% - 108px) / 4);
+  height:104px;
+  padding:0;
+  margin:0;
+  border:0;
+  background:transparent;
+  display:flex;
+  align-items:flex-end;
+  justify-content:center;
+  cursor:grab;
+  -webkit-user-select:none;
+  user-select:none;
+  -webkit-touch-callout:none;
+  transition:transform .2s;
+}
+.cert-viewport.is-dragging .cert-card{
+  cursor:grabbing;
+}
+.cert-badge-img{
+  max-width:100%;
+  max-height:92px;
+  width:auto;
+  height:auto;
+  object-fit:contain;
+  object-position:center bottom;
+  mix-blend-mode:multiply;
+  -webkit-user-drag:none;
+  -webkit-user-select:none;
+  user-select:none;
+  pointer-events:none;
+}
+.cert-pair{
+  width:100%;
+  height:100%;
+  display:flex;
+  align-items:flex-end;
+  justify-content:center;
+  gap:8px;
+  padding-inline:4px;
+}
+.cert-pair .cert-badge-img{
+  flex:1 1 0;
+  min-width:0;
+  max-width:calc(50% - 4px);
+  max-height:80px;
+}
+
+/* ── FOOTER ── */
+.ftr{
+  border-top:1px solid var(--line);
+  background:var(--ink);
+  color:var(--bone);
+}
+.ftr a{
+  cursor:pointer;
+}
+.ftr-grid{
+  display:grid;
+  grid-template-columns:minmax(260px,1.25fr) repeat(2,minmax(160px,.9fr)) minmax(180px,1fr);
+  gap:clamp(32px,4vw,56px);
+  padding-block:clamp(56px,6vw,84px) clamp(44px,5vw,64px);
+  align-items:start;
+}
+.ftr-brand{
+  display:grid;
+  gap:16px;
+  align-content:start;
+}
+.ftr-logo-row{
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
+.ftr-brand img{
+  width:52px;
+  height:auto;
+  flex:none;
+}
+.ftr-brand-name{
+  display:grid;
+  gap:2px;
+}
+.ftr-brand-name b{
+  font-family:var(--f-display);
+  font-weight:600;
+  font-size:21px;
+  letter-spacing:.05em;
+  line-height:1.15;
+  color:var(--bone);
+}
+.ftr-brand-name span{
+  font-size:13.5px;
+  color:var(--bone-2);
+}
+.social{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:12px;
+  margin-top:2px;
+}
+.social a{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:34px;
+  height:34px;
+  border-radius:4px;
+  color:var(--bone);
+  border:1px solid rgba(243,242,237,.16);
+  background:rgba(243,242,237,.03);
+  transition:color .2s ease,border-color .2s ease,background .2s ease,transform .2s ease;
+}
+.social a:hover,
+.social a:focus-visible,
+.social a.is-selected{
+  color:#FFFFFF;
+  border-color:var(--bone);
+  background:rgba(243,242,237,.16);
+  transform:translateY(-1px);
+}
+.social svg{
+  width:16px;
+  height:16px;
+  display:block;
+  fill:currentColor;
+}
+.ftr-contacts{
+  display:grid;
+  gap:8px;
+  margin-top:2px;
+  font-family:var(--f-mono);
+  font-size:12.5px;
+  letter-spacing:.04em;
+  color:var(--bone-2);
+}
+.ftr-contacts a{
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  width:fit-content;
+  color:var(--bone-2);
+  transition:color .2s ease;
+}
+.ftr-contacts a:hover,
+.ftr-contacts a:focus-visible,
+.ftr-contacts a.is-selected{
+  color:var(--sand);
+  text-decoration:underline;
+  text-underline-offset:3px;
+}
+.ftr-contacts svg{
+  width:14px;
+  height:14px;
+  flex:none;
+  color:var(--sand);
+}
+.ftr-col h4{
+  font-family:var(--f-body);
+  font-size:14.5px;
+  font-weight:700;
+  letter-spacing:0;
+  text-transform:none;
+  color:var(--bone);
+  margin-bottom:16px;
+}
+.ftr-col ul{
+  list-style:none;
+  padding:0;
+  margin:0;
+  display:grid;
+  gap:9px;
+}
+.ftr-col ul a{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  font-size:14.5px;
+  color:var(--bone-2);
+  transition:color .18s ease,transform .18s ease;
+}
+.ftr-col ul a:hover,
+.ftr-col ul a:focus-visible,
+.ftr-col ul a.is-selected{
+  color:var(--sand);
+  transform:translateX(3px);
+}
+.ftr-bot{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px 28px;
+  justify-content:space-between;
+  align-items:center;
+  padding-block:20px 26px;
+  border-top:1px solid var(--line);
+  color:var(--fog);
+  font-size:12.5px;
+}
+.ftr-bot-links{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:18px;
+}
+.ftr-bot-links a{
+  color:var(--fog);
+  transition:color .2s ease;
+}
+.ftr-bot-links a:hover,
+.ftr-bot-links a:focus-visible,
+.ftr-bot-links a.is-selected{
+  color:var(--bone);
+}
+
+@media (max-width:1180px){
+  .menu{display:none}
+  .burger{display:flex}
+  .hdr-act{margin-left:auto}
+  .cert-track{gap:24px}
+  .cert-card{flex:0 0 calc((100% - 24px) / 2)}
+}
+@media (max-width:960px){
+  .cmt-grid,
+  .cmt-grid--reverse{grid-template-columns:minmax(0,1fr)}
+  .cmt-grid--reverse .cmt-media,
+  .cmt-grid--reverse .cmt-copy{order:unset}
+  .cmt-media{max-width:540px}
+  .cmt-heading{max-width:none}
+  .std-banner{background-attachment:scroll}
+  .ftr-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ftr-brand{grid-column:1/-1}
+}
+@media (max-width:600px){
+  :root{--hdr:66px}
+  .brand img{height:42px}
+  .cert-strip{padding-top:56px}
+  .cert-wrap{grid-template-columns:32px minmax(0,1fr) 32px;gap:12px}
+  .cert-track{gap:16px}
+  .cert-card{flex:0 0 100%}
+  .ftr-grid{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+
+<!-- ───────── HEADER ───────── -->
+<header class="hdr" id="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="main.html" aria-label="Terramars Tactical 홈"><img src="assets/logo-horizontal.png" alt="Terramars Tactical" width="1635" height="483"></a>
+    <nav class="menu" aria-label="주 메뉴">
+      <ul>
+        <li class="has-sub"><a href="">Firm <i class="caret"></i></a>
+          <div class="sub">
+            <a href="who-we-are.html">WHO WE ARE <span>WHO</span></a>
+            <a href="our-commitment.html">OUR COMMITMENT <span>CMT</span></a>
+            <a href="our-history.html">OUR HISTORY <span>HST</span></a>
+          </div>
+        </li>
+        <li class="has-sub"><a href="">PERSONNEL <i class="caret"></i></a>
+          <div class="sub">
+            <a href="armed-unarmed-personnel.html">ARMED &amp; UNARMED PERSONNEL <span>OPS</span></a>
+            <a href="specialized-medical-personnel.html">SPECIALIZED MEDICAL PERSONNEL <span>MED</span></a>
+            <a href="aviation-mobility-personnel.html">AVIATION &amp; MOBILITY PERSONNEL <span>AMP</span></a>
+            <a href="">COMMAND, INTEL &amp; COMMS STAFF <span>CIC</span></a>
+          </div>
+        </li>
+        <li class="has-sub"><a href="">TECHNOLOGY <i class="caret"></i></a>
+          <div class="sub">
+            <a href="">TERRAMARS TACTICAL AIR-GROUND COMMAND GRID <span>TTAC</span></a>
+            <a href="">MULTI-OPTIC NIGHT VISION <span>NVG</span></a>
+            <a href="">AIR-GROUND SENSOR &amp; STRIKE <span>ISR</span></a>
+          </div>
+        </li>
+        <li class="has-sub"><a href="">CRITICAL SERVICES <i class="caret"></i></a>
+          <div class="sub">
+            <a href="">ASSET &amp; CORPORATE PROTECTION <span>AST</span></a>
+            <a href="">FACILITY SECURITY <span>FAC</span></a>
+            <a href="">RESOURCE ACQUISITION SUPPORT <span>RSC</span></a>
+            <a href="">INTELLIGENCE COLLECTION &amp; ANALYSIS <span>INT</span></a>
+            <a href="">AERIAL INTELLIGENCE &amp; RECON <span>AIR</span></a>
+          </div>
+        </li>
+        <li class="has-sub"><a href="">TRAINING <i class="caret"></i></a>
+          <div class="sub">
+            <a href="">Terramars Joint Training Center <span>TJTC</span></a>
+          </div>
+        </li>
+        <li class="has-sub"><a href="">CAREERS <i class="caret"></i></a>
+          <div class="sub">
+            <a href="">CURRENT OPENINGS <span>OPN</span></a>
+            <a href="">SELECTION PROCESS <span>SEL</span></a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+    <div class="hdr-act">
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="메뉴 열기"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<!-- 모바일 메뉴 -->
+<div class="mnav" id="mnav" hidden>
+  <div class="wrap">
+    <nav aria-label="모바일 메뉴">
+      <div class="mgroup"><a class="mtop" href="">Firm</a><a href="who-we-are.html">Who We Are</a><a href="our-commitment.html">Our Commitment</a><a href="our-history.html">Our History</a></div>
+      <div class="mgroup"><a class="mtop" href="">Personnel</a><a href="armed-unarmed-personnel.html">Armed/Unarmed · Medical · Aviation · Command</a></div>
+      <div class="mgroup"><a class="mtop" href="">Technology</a><a href="">TTAC Command Grid · NVG · ISR</a></div>
+      <div class="mgroup"><a class="mtop" href="">Critical Services</a><a href="">Convoy · Infrastructure · Maritime · Intel</a></div>
+      <div class="mgroup"><a class="mtop" href="">Training</a><a href="">Tactical Consulting · Field &amp; Urban Drills</a></div>
+      <div class="mgroup"><a class="mtop" href="">Careers</a><a href="">Active Recruitment · Selection · Benefits</a></div>
+    </nav>
+  </div>
+</div>
+
+<main>
+  <!-- ───────── 1. HERO ("우리의 약속") ───────── -->
+  <section class="cmt-hero" id="top">
+    <img class="cmt-hero-bg" src="assets/slide-1.jpg" alt="우리의 약속 배경">
+    <div class="cmt-hero-shade"></div>
+    <div class="wrap cmt-hero-in">
+      <h1>Our Commitment</h1>
+    </div>
+  </section>
+
+  <!-- ───────── 2. 품질 약속 (좌측 세로형 이미지 / 우측 텍스트) ───────── -->
+  <section class="cmt-sec cmt-sec--a" id="quality">
+    <div class="wrap cmt-grid">
+      <div class="cmt-media">
+        <img src="assets/slide-6.jpg" alt="작전 품질 및 현장 표준 점검 중인 대원">
+      </div>
+      <div class="cmt-copy">
+        <p class="cmt-kicker">품질 약속</p>
+        <h2 class="cmt-heading">실수 없는 임무 수행과 품질 관리는 전 임직원의 공동 책임입니다.</h2>
+        <p class="cmt-body">Terramars Tactical, LLC는 작전 기획·자문, 정보 수집과 분석, 해외 자원 확보 지원, 핵심 시설 경비, 항공 정찰·정비 등 모든 분야에서 높은 수준의 임무 품질을 지킵니다. 위험이 큰 현장에서도 의뢰인의 중요한 자산을 안전하게 지키고, 계약 조건과 국제 기준을 철저히 따르는 사전 위험 관리 시스템을 운영하고 있습니다.</p>
+        <div class="cmt-more-panel" id="panel-quality">
+          <div class="cmt-more-inner">
+            <p>우리의 현장 지원과 자문 팀은 정해진 행동 기준, 꼼꼼한 장비·전술 점검, 여러 단계의 지휘 소통 절차를 바탕으로 움직입니다. 위험 요소를 미리 찾아내 통제함으로써 의뢰인의 주요 시설과 인력이 끊김 없이 임무를 이어갈 수 있도록 돕습니다.</p>
+            <p>현장 상황과 임무 성격에 맞춰 꾸려지는 전담 팀은 쌓아온 현장 경험과 철저한 사후 점검을 통해 어떤 어려운 상황에서도 믿을 수 있는 결과만을 만들어 냅니다.</p>
+          </div>
+        </div>
+        <button class="cmt-toggle" type="button" aria-expanded="false" aria-controls="panel-quality">
+          <span class="toggle-label">더 보기</span> <span class="toggle-ar" aria-hidden="true">↓</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── 3. 윤리 강령 및 비밀유지 원칙 (좌측 텍스트 / 우측 세로형 이미지) ───────── -->
+  <section class="cmt-sec cmt-sec--b" id="ethics">
+    <div class="wrap cmt-grid cmt-grid--reverse">
+      <div class="cmt-media">
+        <img src="assets/slide-5.jpg" alt="석양 아래 무전 통신 및 지휘 통제를 수행하는 대원">
+      </div>
+      <div class="cmt-copy">
+        <p class="cmt-kicker">윤리 강령 및 비밀유지 원칙</p>
+        <h2 class="cmt-heading">엄격한 규율과 비밀 유지는 모든 신뢰의 출발점입니다.</h2>
+        <p class="cmt-body">미국령 버진아일랜드 세인트토머스에 등록된 유한회사 Terramars Tactical, LLC는 관련 법과 계약 약속을 지키면서, 의뢰한 기관·기업·정부의 이름과 계약 내용을 외부에 알리지 않고 철저히 보호합니다. 이해관계가 꼬이거나 정보가 새어 나가지 않도록 임무마다 인력과 통신망, 지휘선을 완전히 나누어 운영합니다.</p>
+        <div class="cmt-more-panel" id="panel-ethics">
+          <div class="cmt-more-inner">
+            <p>암호화된 통신망과 임무별 철저한 분리 체계를 통해, 현장에 나간 대원이라도 다른 계약의 존재나 세부 내용을 알 수 없도록 관리합니다. 의뢰인의 중요한 정보와 이익은 계약이 끝난 뒤에도 변함없이 비밀로 지켜집니다.</p>
+            <p>부정부패 금지, 공정한 거래, 정보 보호 원칙은 임직원과 계약 인력 모두에게 예외 없이 적용되며, 직업윤리나 조직 규율을 해치는 행동은 허용하지 않습니다.</p>
+          </div>
+        </div>
+        <button class="cmt-toggle" type="button" aria-expanded="false" aria-controls="panel-ethics">
+          <span class="toggle-label">더 보기</span> <span class="toggle-ar" aria-hidden="true">↓</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── 4. 윤리 위반 신고 핫라인 및 고충 처리 절차 (좌측 세로형 이미지 / 우측 텍스트) ───────── -->
+  <section class="cmt-sec cmt-sec--a" id="hotline">
+    <div class="wrap cmt-grid">
+      <div class="cmt-media">
+        <img src="assets/slide-1.jpg" alt="야간 작전 브리핑 및 지휘 체계를 점검하는 대원들">
+      </div>
+      <div class="cmt-copy">
+        <p class="cmt-kicker">윤리 위반 신고 핫라인 및 고충 처리 절차</p>
+        <h2 class="cmt-heading">투명한 점검과 고충 해결은 조직의 책임과 신뢰를 지킵니다.</h2>
+        <p class="cmt-body">Terramars Tactical은 각지에서 활동하는 임직원과 현장 인력, 협력 파트너, 외부 관계자가 규칙이나 계약 위반, 부당한 일이나 윤리적 문제를 편하게 알릴 수 있도록 독립적인 신고·처리 창구를 둡니다. 들어온 신고는 현장 지휘선과 분리된 법무·윤리 담당 부서에서 빠르고 공정하게 조사합니다.</p>
+        <div class="cmt-more-panel" id="panel-hotline">
+          <div class="cmt-more-inner">
+            <p>신고와 고충 접수는 전용 보안 페이지에서 24시간 내내 익명으로 남길 수 있으며, 공식 문의 메일(support@terramarstac.com)과 지역별 직통 연락처를 통해서도 언제든 접수할 수 있습니다.</p>
+            <p>성실하게 문제를 제기한 사람의 신원은 최고 수준으로 보호하며, 신고했다는 이유로 인사상 불이익을 주거나 보복하는 일은 엄격히 금지합니다.</p>
+          </div>
+        </div>
+        <button class="cmt-toggle" type="button" aria-expanded="false" aria-controls="panel-hotline">
+          <span class="toggle-label">더 보기</span> <span class="toggle-ar" aria-hidden="true">↓</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── 5. 인권 보호 및 작전 규범 (좌측 텍스트 + 정책 항목 / 우측 세로형 이미지) ───────── -->
+  <section class="cmt-sec cmt-sec--b" id="human-rights">
+    <div class="wrap cmt-grid cmt-grid--reverse">
+      <div class="cmt-media">
+        <img src="assets/slide-4.jpg" alt="현장 보안 및 작전 규범을 수행하는 요원">
+      </div>
+      <div class="cmt-copy">
+        <p class="cmt-kicker">인권 보호 및 작전 규범</p>
+        <h2 class="cmt-heading">국제 기준에 맞는 행동 원칙은 임무 수행의 바탕입니다.</h2>
+        <p class="cmt-body">Terramars Tactical은 민간보안기업 국제 행동강령(ICoCA)과 국제 인도법의 기본 정신을 따르며, 경비·자산 보호·해외 자원 지원 현장마다 엄격한 무력 사용 제한 규정과 인권 보호 기준을 적용합니다. 전 인원이 정기적으로 국제 규범과 현장 윤리 교육을 받도록 하여 법과 절차를 지키는 전문성을 유지합니다.</p>
+        <div class="cmt-more-panel" id="panel-hr">
+          <div class="cmt-more-inner">
+            <p>모든 사업장과 물품 공급 과정에서 강제 노동, 인신매매, 현대판 노예제를 절대 용납하지 않으며, 협력업체와 현지 거래처에도 같은 수준의 기준을 요구합니다.</p>
+            <p>현장 활동이 주변 주민과 지역사회에 미칠 영향을 미리 살피고, 인권 침해나 규정 위반이 생기지 않도록 현장을 꾸준히 살피고 바로잡고 있습니다.</p>
+          </div>
+        </div>
+        <button class="cmt-toggle" type="button" aria-expanded="false" aria-controls="panel-hr">
+          <span class="toggle-label">더 보기</span> <span class="toggle-ar" aria-hidden="true">↓</span>
+        </button>
+
+        <div class="policy-list" role="group" aria-label="인권 보호 정책 항목 선택">
+          <button class="policy-btn" type="button" aria-pressed="false" data-policy="현대판 노예제 방지법 성명서">
+            <span class="policy-badge" aria-hidden="true"><span>→</span></span>
+            <span>현대판 노예제 방지법 성명서</span>
+          </button>
+          <button class="policy-btn" type="button" aria-pressed="false" data-policy="인신매매 방지 정책">
+            <span class="policy-badge" aria-hidden="true"><span>→</span></span>
+            <span>인신매매 방지 정책</span>
+          </button>
+          <button class="policy-btn" type="button" aria-pressed="false" data-policy="인권 정책">
+            <span class="policy-badge" aria-hidden="true"><span>→</span></span>
+            <span>인권 정책</span>
+          </button>
+        </div>
+        <p class="policy-note" id="policyNote" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── 6. 표준 및 인증 다크 배너 ───────── -->
+  <section class="std-banner" id="standards" aria-label="표준 및 인증 배너">
+    <div class="std-banner-shade"></div>
+    <div class="wrap std-banner-in">
+      <p class="std-kicker">표준 및 인증</p>
+      <h2 class="std-heading">국제 기준으로 검증된 운영 체계는 흔들리지 않는 신뢰를 만듭니다.</h2>
+      <p class="std-desc">Terramars Tactical은 작전 자문, 정보 수집과 분석, 기업·시설 경비, 항공 지원 등 공식 제공하는 모든 분야에서 높은 수준의 국제 보안·품질 기준을 갖췄습니다. 외부 심사와 내부 품질 관리를 통해 까다로운 환경에서도 의뢰인의 핵심 자산을 지키고 안정적인 결과를 제공합니다.</p>
+    </div>
+  </section>
+
+  <!-- ───────── 7. 인증 배지 슬라이더 ───────── -->
+  <section class="cert-strip" aria-label="인증 및 표준 배지">
+    <div class="wrap cert-wrap">
+      <button class="cert-arrow" id="certPrev" type="button" aria-label="이전 인증 항목">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="15 18 9 12 15 6"></polyline>
+        </svg>
+      </button>
+      <div class="cert-viewport" id="certViewport">
+        <div class="cert-track" id="certTrack">
+          <div class="cert-card" aria-hidden="true">
+            <img class="cert-badge-img" src="assets/irsc.png" alt="" draggable="false">
+          </div>
+          <div class="cert-card" aria-hidden="true">
+            <img class="cert-badge-img" src="assets/nqa.png" alt="" draggable="false">
+          </div>
+          <div class="cert-card" aria-hidden="true">
+            <img class="cert-badge-img" src="assets/gcrab.png" alt="" draggable="false">
+          </div>
+          <div class="cert-card" aria-hidden="true">
+            <div class="cert-pair">
+              <img class="cert-badge-img" src="assets/nqa.png" alt="" draggable="false">
+              <img class="cert-badge-img" src="assets/nqa.png" alt="" draggable="false">
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="cert-arrow" id="certNext" type="button" aria-label="다음 인증 항목">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </button>
+    </div>
+  </section>
+</main>
+
+<!-- ───────── FOOTER ───────── -->
+<footer class="ftr" id="footer">
+  <div class="wrap ftr-grid">
+    <div class="ftr-brand">
+      <div class="ftr-logo-row">
+        <img src="assets/emblem.png" alt="Terramars Tactical 엠블럼" width="431" height="472">
+        <div class="ftr-brand-name">
+          <b>Terramars Tactical</b>
+          <span>땅과 바다, 어떤 전장에서도.</span>
+        </div>
+      </div>
+
+      <div class="social" aria-label="소셜 미디어 링크">
+        <a href="https://discord.gg/hF3UuhpFxF" target="_blank" rel="noopener" aria-label="Discord" title="Discord">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+          </svg>
+        </a>
+        <a href="" aria-label="YouTube" title="YouTube">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+          </svg>
+        </a>
+        <a href="" aria-label="Instagram" title="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+          </svg>
+        </a>
+        <a href="" aria-label="X" title="X">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+          </svg>
+        </a>
+      </div>
+
+      <div class="ftr-contacts">
+        <a href="">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span>+1 595 959 5959</span>
+        </a>
+        <a href="">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2"/>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+          </svg>
+          <span>support@terramarstac.com</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="ftr-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="">회사 소개</a></li>
+        <li><a href="">우리의 원칙</a></li>
+        <li><a href="">활동 영역</a></li>
+        <li><a href="">TTAC 작전 체계</a></li>
+      </ul>
+    </div>
+
+    <div class="ftr-col">
+      <h4>Activities</h4>
+      <ul>
+        <li><a href="">정기 작전</a></li>
+        <li><a href="">훈련</a></li>
+        <li><a href="">편제</a></li>
+        <li><a href="">주요 인사이트</a></li>
+      </ul>
+    </div>
+
+    <div class="ftr-col">
+      <h4>Enlist</h4>
+      <ul>
+        <li><a href="">입대 절차</a></li>
+        <li><a href="">입사 신청</a></li>
+        <li><a href="https://discord.gg/hF3UuhpFxF" target="_blank" rel="noopener">디스코드 입대 채널</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="wrap ftr-bot">
+    <span>© 2026 Terramars Tactical.</span>
+    <div class="ftr-bot-links">
+      <a href="">채용 안내</a>
+      <a href="#top" class="back-to-top">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  /* ── 헤더 스크롤 & 드롭다운 ── */
+  const hdr = document.getElementById('hdr');
+  const onScroll = () => hdr && hdr.classList.toggle('is-solid', window.scrollY > 24);
+  addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  const subItems = [...document.querySelectorAll('.menu .has-sub')];
+  const closeAllSubs = exceptItem => {
+    subItems.forEach(item => {
+      if (item !== exceptItem) {
+        item.classList.remove('is-open');
+      }
+    });
+  };
+
+  subItems.forEach(item => {
+    item.addEventListener('mouseenter', () => {
+      closeAllSubs(item);
+      item.classList.add('is-open');
+    });
+    item.addEventListener('mouseleave', () => {
+      item.classList.remove('is-open');
+    });
+  });
+
+  document.addEventListener('click', e => {
+    const clickedSubItem = e.target.closest('.menu .has-sub');
+    closeAllSubs(clickedSubItem);
+
+    if (clickedSubItem && !e.target.closest('.sub a')) {
+      clickedSubItem.classList.toggle('is-open');
+    }
+  });
+
+  /* ── 모바일 메뉴 ── */
+  const burger = document.getElementById('burger');
+  const mnav = document.getElementById('mnav');
+  const setMenu = open => {
+    if (!mnav || !burger) return;
+    mnav.hidden = !open;
+    burger.setAttribute('aria-expanded', String(open));
+    burger.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+    burger.classList.toggle('is-open', open);
+    hdr && hdr.classList.toggle('menu-open', open);
+    document.documentElement.classList.toggle('lock', open);
+  };
+  if (burger && mnav) {
+    burger.addEventListener('click', () => setMenu(mnav.hidden));
+    mnav.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+  }
+  addEventListener('keydown', e => {
+    if (e.key === 'Escape') {
+      closeAllSubs(null);
+      if (mnav && !mnav.hidden) { setMenu(false); burger && burger.focus(); }
+    }
+  });
+  matchMedia('(min-width: 1181px)').addEventListener('change', e => { if (e.matches) setMenu(false); });
+
+  /* ── 현재 페이지(our-commitment.html)로 향하는 링크 클릭 시 최상단 스크롤 ── */
+  document.querySelectorAll('a[href="our-commitment.html"]').forEach(link => {
+    link.addEventListener('click', e => {
+      const currentFile = (location.pathname.split('/').pop() || '').toLowerCase();
+      if (currentFile === 'our-commitment.html') {
+        e.preventDefault();
+        closeAllSubs(null);
+        setMenu(false);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    });
+  });
+
+  /* ── Back to top 부드러운 최상단 스크롤 ── */
+  document.querySelectorAll('.back-to-top').forEach(link => {
+    link.addEventListener('click', e => {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  });
+
+  /* ── 섹션별 '더 보기 ↓' / '간략히 보기 ↑' 토글 ── */
+  document.querySelectorAll('.cmt-toggle').forEach(btn => {
+    const targetId = btn.getAttribute('aria-controls');
+    const panel = document.getElementById(targetId);
+    const labelEl = btn.querySelector('.toggle-label');
+    const arrowEl = btn.querySelector('.toggle-ar');
+    if (!panel) return;
+
+    btn.addEventListener('click', () => {
+      const nextOpen = !panel.classList.contains('is-open');
+      panel.classList.toggle('is-open', nextOpen);
+      btn.setAttribute('aria-expanded', String(nextOpen));
+      btn.classList.toggle('is-selected', nextOpen);
+      if (labelEl) labelEl.textContent = nextOpen ? '간략히 보기' : '더 보기';
+      if (arrowEl) arrowEl.textContent = nextOpen ? '↑' : '↓';
+    });
+  });
+
+  /* ── 인권 보호 정책 항목 선택 ── */
+  const policyBtns = [...document.querySelectorAll('.policy-btn')];
+  const policyNote = document.getElementById('policyNote');
+  policyBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const isSelected = btn.classList.contains('is-selected');
+      policyBtns.forEach(b => {
+        b.classList.remove('is-selected');
+        b.setAttribute('aria-pressed', 'false');
+      });
+      if (!isSelected) {
+        btn.classList.add('is-selected');
+        btn.setAttribute('aria-pressed', 'true');
+        if (policyNote) {
+          policyNote.textContent = `선택된 정책 문서: ${btn.dataset.policy}`;
+        }
+      } else if (policyNote) {
+        policyNote.textContent = '';
+      }
+    });
+  });
+
+  /* ── 인증 배지 슬라이더 (화살표 + 드래그 이동 + 선택 불가) ── */
+  const viewport = document.getElementById('certViewport');
+  const track = document.getElementById('certTrack');
+  const prevCert = document.getElementById('certPrev');
+  const nextCert = document.getElementById('certNext');
+
+  if (viewport && track && prevCert && nextCert) {
+    const originalCards = [...track.querySelectorAll('.cert-card')];
+
+    if (originalCards.length > 0 && originalCards.length <= 4) {
+      originalCards.forEach(card => {
+        const clone = card.cloneNode(true);
+        track.appendChild(clone);
+      });
+    }
+
+    const allCards = [...track.querySelectorAll('.cert-card')];
+    let offsetIdx = 0;
+    let isAnimating = false;
+    let isDragging = false;
+    let startX = 0;
+    let currentDeltaX = 0;
+    let resetTimer = null;
+
+    const getStep = () => {
+      const firstCard = allCards[0];
+      if (!firstCard) return 0;
+      const gap = parseFloat(getComputedStyle(track).gap) || 36;
+      return firstCard.getBoundingClientRect().width + gap;
+    };
+
+    const setPxTransform = (px, animate = true) => {
+      track.style.transition = animate ? 'transform .38s cubic-bezier(.22,1,.36,1)' : 'none';
+      track.style.transform = `translate3d(${px}px, 0, 0)`;
+    };
+
+    const setIndexTransform = (idx, animate = true) => {
+      setPxTransform(-idx * getStep(), animate);
+    };
+
+    const normalizeLoopIndex = () => {
+      if (offsetIdx >= originalCards.length) {
+        offsetIdx = 0;
+        setIndexTransform(offsetIdx, false);
+      } else if (offsetIdx < 0) {
+        offsetIdx = originalCards.length - 1;
+        setIndexTransform(offsetIdx, false);
+      }
+    };
+
+    const goNext = () => {
+      if (isAnimating || allCards.length <= 1) return;
+      clearTimeout(resetTimer);
+      isAnimating = true;
+      offsetIdx += 1;
+      setIndexTransform(offsetIdx, true);
+
+      resetTimer = setTimeout(() => {
+        if (offsetIdx >= originalCards.length) {
+          offsetIdx = 0;
+          setIndexTransform(offsetIdx, false);
+        }
+        isAnimating = false;
+      }, 400);
+    };
+
+    const goPrev = () => {
+      if (isAnimating || allCards.length <= 1) return;
+      clearTimeout(resetTimer);
+      isAnimating = true;
+      if (offsetIdx <= 0) {
+        offsetIdx = originalCards.length;
+        setIndexTransform(offsetIdx, false);
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => {
+            offsetIdx -= 1;
+            setIndexTransform(offsetIdx, true);
+          });
+        });
+      } else {
+        offsetIdx -= 1;
+        setIndexTransform(offsetIdx, true);
+      }
+
+      resetTimer = setTimeout(() => {
+        isAnimating = false;
+      }, 400);
+    };
+
+    nextCert.addEventListener('click', goNext);
+    prevCert.addEventListener('click', goPrev);
+
+    viewport.addEventListener('dragstart', e => e.preventDefault());
+    viewport.addEventListener('selectstart', e => e.preventDefault());
+
+    viewport.addEventListener('pointerdown', e => {
+      if (e.button !== undefined && e.button !== 0 && e.pointerType === 'mouse') return;
+      if (allCards.length <= 1) return;
+
+      clearTimeout(resetTimer);
+      isAnimating = false;
+      normalizeLoopIndex();
+
+      isDragging = true;
+      startX = e.clientX;
+      currentDeltaX = 0;
+      viewport.classList.add('is-dragging');
+      track.style.transition = 'none';
+      viewport.setPointerCapture?.(e.pointerId);
+    });
+
+    viewport.addEventListener('pointermove', e => {
+      if (!isDragging) return;
+      currentDeltaX = e.clientX - startX;
+      if (Math.abs(currentDeltaX) > 3) {
+        window.getSelection()?.removeAllRanges();
+      }
+      const basePx = -offsetIdx * getStep();
+      setPxTransform(basePx + currentDeltaX, false);
+    });
+
+    const endDrag = e => {
+      if (!isDragging) return;
+      isDragging = false;
+      viewport.classList.remove('is-dragging');
+      viewport.releasePointerCapture?.(e.pointerId);
+
+      const step = getStep() || 120;
+      const threshold = Math.min(48, step * 0.22);
+
+      if (currentDeltaX <= -threshold) {
+        offsetIdx += 1;
+        isAnimating = true;
+        setIndexTransform(offsetIdx, true);
+        resetTimer = setTimeout(() => {
+          if (offsetIdx >= originalCards.length) {
+            offsetIdx = 0;
+            setIndexTransform(offsetIdx, false);
+          }
+          isAnimating = false;
+        }, 400);
+      } else if (currentDeltaX >= threshold) {
+        if (offsetIdx <= 0) {
+          offsetIdx = originalCards.length;
+          setIndexTransform(offsetIdx, false);
+          requestAnimationFrame(() => {
+            requestAnimationFrame(() => {
+              offsetIdx -= 1;
+              isAnimating = true;
+              setIndexTransform(offsetIdx, true);
+              resetTimer = setTimeout(() => {
+                isAnimating = false;
+              }, 400);
+            });
+          });
+        } else {
+          offsetIdx -= 1;
+          isAnimating = true;
+          setIndexTransform(offsetIdx, true);
+          resetTimer = setTimeout(() => {
+            isAnimating = false;
+          }, 400);
+        }
+      } else {
+        setIndexTransform(offsetIdx, true);
+      }
+
+      currentDeltaX = 0;
+    };
+
+    viewport.addEventListener('pointerup', endDrag);
+    viewport.addEventListener('pointercancel', endDrag);
+
+    addEventListener('resize', () => setIndexTransform(offsetIdx, false), { passive: true });
+    setIndexTransform(0, false);
+  }
+})();
+</script>
+</body>
+</html>
